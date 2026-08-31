@@ -61,24 +61,33 @@ left-aligned display type, and the numbers sitting *inside* the hero. That is
 the shape of the Hugo Blox premium **Conference** template's `hero-with-stats`,
 rebuilt here on the current stack (see the note at the end of this file).
 
-The artwork all comes from the club's own printed material. Two source assets
-are committed and everything else is derived from them by a build script kept
-beside its output, so a change to the logo re-flows through the site:
+All of the artwork descends from one committed file:
+`assets/media/sources/save-the-date-2024.pdf`, the club's own 2024 flyer. In it
+the wordmark is live Helvetica and the roundels are vector, so it re-renders
+sharp at any size — which no bitmap the club has would.
 
-| Source | What it is |
-|---|---|
-| `assets/media/logo/lockup.png` | The logo lockup at 3888px wide — coloured roundels, the nucleosome as the "o", the wordmark in black. Rendered from the vector art in the 2024 Save-the-Date PDF, so it is sharp at any size. Counters inside the letters are transparent; the white N/Y/C glyphs are not. |
-| `assets/media/skyline.png` | The skyline as it appears on the flyers, 5100px wide, skyline above and mirrored reflection below. |
+Nothing else is drawn by hand. Each step is a script kept beside its output, and
+running them in the order below reproduces every image in the repo byte for
+byte. Replace the PDF (or the artwork inside it) and re-run the chain, and the
+new logo flows through the hero and the event cards together.
 
 | Generated | Script | What it does |
 |---|---|---|
+| `assets/media/logo/lockup.png` `assets/media/skyline.png` | `artwork.build.py` | Extracts the two masters from the PDF: the lockup at 3888px (900 dpi over the logo's page rectangle) and the skyline at 5100px. Counters inside the letters are made transparent so the wordmark can be recoloured; the white N/Y/C glyphs are kept. **Run this first** — the rest read its output. |
 | `assets/media/logo/lockup-dark.png` | `logo/lockup-dark.build.py` | The lockup for dark grounds: wordmark recoloured white, and the navy "C" roundel lifted to a lighter tint of the same hue so it does not vanish into the navy hero. Set `LIFT_C = False` to keep the exact brand navy. |
 | `assets/media/hero-skyline.jpg` | `hero-skyline.build.py` | Drops the reflection and the wordmark baked into the skyline art, then composites the silhouette over a navy gradient with a warm low-left glow. |
 | `content/events/<slug>/featured.png` | `featured-cards.build.py` | The card image for each symposium. Rendered through headless Chromium from `featured-card.build.html` so the cards are set in the site's own Inter; run `hugo` once first so the font exists. Add a row to `CARDS` in the script for a new symposium. |
 
-Re-run either with `python3 <script>` from the repo root (needs `pillow`,
-`numpy` and `scipy`). If the hero image is replaced with a photograph, keep it
-dark enough for white text, or set `text_color_light: false` on the block.
+Run each with `python3 <script>` from the repo root. `artwork.build.py` needs
+`pymupdf` as well as `pillow`, `numpy` and `scipy`; the others need everything
+but `pymupdf`. If the hero image is replaced with a photograph, keep it dark
+enough for white text, or set `text_color_light: false` on the block.
+
+Only the Save-the-Date is committed. The agenda, schedule and
+program-and-abstracts PDFs are deliberately **not** in the repo: this
+repository is public, and those carry every talk title and, in the 2025
+program, the full abstracts — the same unpublished work the agendas leave out
+on purpose (see above). Keep them wherever the organizers keep their files.
 
 Note that the wordmark is **baked into the skyline artwork** in every PDF the
 club has published, so `hero-skyline.build.py` has to mask it off — the hero
