@@ -32,15 +32,15 @@ sections:
           <img class="ncc-hero-wordmark" src="/media/logo/lockup-dark.png"
                alt="NYC Chromatin Club" width="3888" height="532">
 
-          <p class="ncc-hero-kicker">Founded 2020 &middot; Eight institutions &middot; Five boroughs</p>
+          <p class="ncc-hero-kicker">Chromatin, epigenetics, and genome regulation</p>
 
           <h1 class="ncc-hero-title">Symposium 2027</h1>
 
           <p class="ncc-hero-sub">Summer 2027 &middot; New York City</p>
 
           <p class="ncc-hero-lead">
-            Two keynotes, short talks picked from submitted abstracts, and a poster
-            session over lunch. Free to attend.
+            Two keynotes, short talks picked from submitted abstracts, and a
+            poster session.
           </p>
 
           <p class="ncc-hero-actions">
@@ -51,7 +51,6 @@ sections:
           <dl class="ncc-hero-stats">
             <div><dt>Symposia</dt><dd>3</dd></div>
             <div><dt>Institutions</dt><dd>8</dd></div>
-            <div><dt>Cost to attend</dt><dd>$0</dd></div>
             <div><dt>Founded</dt><dd>2020</dd></div>
           </dl>
         </div>
@@ -88,7 +87,6 @@ sections:
       text: ''
       fallback_text: 'The 2027 date goes out on the mailing list first.'
       elapsed_text: 'The symposium is under way.'
-      text_after: 'Free to attend, as always.'
       button:
         text: 'Get symposium announcements'
         url: '/join/'
@@ -108,10 +106,10 @@ sections:
           description: A full day of talks and posters, hosted by a different campus each year. The talks are picked from submitted abstracts.
           icon: hero/calendar-days
         - name: Trainees at the podium
-          description: Most of the talks go to graduate students, postdocs and new faculty rather than to established names.
+          description: Most of the talks go to graduate students, postdocs, and new faculty rather than to established names.
           icon: hero/academic-cap
         - name: A Slack that runs all year
-          description: Reagents, protocols, instrument time and job postings, plus a mailing list carrying seminar announcements from every participating institution.
+          description: Reagents, protocols, instrument time, and job postings, plus a mailing list carrying seminar announcements from every participating institution.
           icon: hero/chat-bubble-left-right
     design:
       css_class: "bg-gradient-to-b from-gray-50 to-white dark:from-gray-900 dark:to-gray-800"
@@ -154,7 +152,7 @@ sections:
     content:
       title: Agenda
       text: |
-        Two keynotes, short talks picked from submitted abstracts, and a poster session over lunch. Every symposium keeps its own running order:
+        Two keynotes, short talks picked from submitted abstracts, and a poster session. Every symposium keeps its own running order:
 
         - [**2027**](/events/symposium-2027/) · summer, date to be announced · registration and abstracts open in the spring
         - [**2026**](/events/symposium-2026/) · Columbia University Irving Medical Center · [agenda](/events/symposium-2026/#agenda)
@@ -186,7 +184,7 @@ sections:
 
   # ------------------------------------------------------------------
   # Sponsors, given a slot on the landing page rather than only living
-  # on /sponsors/ — sponsors are what keeps the day free at the door, and
+  # on /sponsors/ — sponsors are what pays for the day, and
   # prospective ones need to see that the club puts them in front of the
   # whole audience.
   # ------------------------------------------------------------------
@@ -195,7 +193,7 @@ sections:
     content:
       mode: latest
       title: Sponsors
-      text: 'The symposium is free to attend because sponsors cover the room, the catering and the poster boards.'
+      text: 'Sponsors cover the room, the catering, and the poster boards.'
       empty_text: |
         Sponsors for 2027 are being lined up. [Your company could be here](/sponsors/).
     design:
@@ -206,7 +204,7 @@ sections:
     id: join-cta
     content:
       title: 'Chromatin in New York? Come join us.'
-      text: 'Membership is free and open to anyone in the New York area working on chromatin, epigenetics, or nuclear biology — faculty, postdocs, students, and staff scientists alike. The next symposium lands in summer 2027 — sign up for the mailing list and the date, the abstract deadline, and seminar Zoom links will reach you first.'
+      text: 'The mailing list is open to anyone in the New York area working on chromatin, epigenetics, or nuclear biology. Sign up and the symposium date, the abstract deadline, and seminar Zoom links reach you first.'
       button:
         text: 'Join the mailing list'
         url: '/join/'

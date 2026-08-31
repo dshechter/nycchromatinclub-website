@@ -1,0 +1,55 @@
+{{/*
+  Mailchimp signup form.
+
+      {{< mailchimp >}}
+      {{< mailchimp button="Get symposium announcements" >}}
+
+  Configured once in config/_default/params.yaml:
+
+      mailchimp:
+        action: 'https://nycchromatinclub.us10.list-manage.com/subscribe/post?u=XXXX&id=YYYY'
+        bot_field: 'b_XXXX_YYYY'
+
+  Both come out of the embed code Mailchimp gives you (Audience → Signup forms
+  → Embedded form). `action` is the form's action URL; `bot_field` is the name
+  of the input inside the `aria-hidden="true"` div near the bottom — Mailchimp's
+  honeypot, which has to be posted empty or the signup is treated as a bot.
+
+  Rather than pasting Mailchimp's own markup, which drags in its stylesheet and
+  jQuery from external hosts, this posts the same fields from the site's own
+  form. Nothing is fetched from Mailchimp, so the CSP stays tight and the page
+  makes no external request until someone actually submits.
+
+  Note that `form-action` in the CSP (params.yaml) must allow list-manage.com or
+  the browser silently blocks the submission.
+
+  With no `action` configured the form is replaced by a note to the organizers,
+  so the page is safe to publish before the list exists.
+*/}}
+{{ $mc := site.Params.mailchimp | default dict }}
+{{ $action := $mc.action | default "" }}
+{{ $button := .Get "button" | default "Subscribe" }}
+
+{{ if $action }}
+  <form class="ncc-mc" action="{{ $action }}" method="post" target="_blank" novalidate>
+    <label class="ncc-mc-label" for="ncc-mc-email">Email address</label>
+    <div class="ncc-mc-row">
+      <input class="ncc-mc-input" type="email" name="EMAIL" id="ncc-mc-email"
+             required autocomplete="email" placeholder="you@institution.edu">
+      <button class="ncc-mc-btn" type="submit" name="subscribe">{{ $button }}</button>
+    </div>
+    {{ with $mc.bot_field }}
+      {{/* Mailchimp's honeypot: real people never see it, bots fill it in. */}}
+      <div aria-hidden="true" style="position:absolute;left:-5000px">
+        <input type="text" name="{{ . }}" tabindex="-1" value="">
+      </div>
+    {{ end }}
+  </form>
+{{ else }}
+  <p class="ncc-mc-todo">
+    <strong>TODO (organizers):</strong> the signup form is not configured yet.
+    Put the Mailchimp <code>action</code> URL and <code>bot_field</code> under
+    <code>mailchimp:</code> in <code>config/_default/params.yaml</code> and this
+    note is replaced by the form.
+  </p>
+{{ end }}

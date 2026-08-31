@@ -8,11 +8,11 @@ sections:
     content:
       title: About the club
       text: |
-        New York City has one of the densest concentrations of chromatin research anywhere — and for a long time those labs barely spoke to each other. A postdoc at Rockefeller could spend three years on a problem a group in the Bronx had already solved, and neither would know.
+        Chromatin research in New York is spread across a lot of institutions that had little routine contact with each other. Two labs a few miles apart could work on the same question for years without either one knowing.
 
-        The **NYC Chromatin Club** was founded in 2020 to fix that. It began as a virtual seminar series when the pandemic closed the campuses, and grew into a standing, city-wide community with an annual symposium, a shared Slack forum, and a mailing list that carries seminar announcements across every participating institution.
+        The **NYC Chromatin Club** was founded in 2020 to fix that. It began as a virtual seminar series when the pandemic closed the campuses, and grew into a city-wide community with an annual symposium, a Slack forum, and a mailing list carrying seminar announcements from every participating institution.
 
-        The club is deliberately weighted toward **early-career scientists**. Graduate students, postdocs, and new investigators get the podium; the symposium program is built from submitted abstracts rather than an invitation list. There are no dues, no membership application, and no institutional requirement beyond working on chromatin somewhere in the New York area.
+        Most of the speaking slots go to **early-career scientists**. Graduate students, postdocs, and new investigators get the podium, and the symposium program is built from submitted abstracts rather than an invitation list. There is no membership application, and no requirement beyond working on chromatin somewhere in the New York area.
     design:
       spacing:
         padding: ['3rem', '0', '1rem', '0']
@@ -67,13 +67,13 @@ sections:
       subtitle: ''
       items:
         - question: Who can join?
-          answer: Anyone working on chromatin, epigenetics, or nuclear biology at a New York–area institution — faculty, postdocs, graduate students, staff scientists, technicians, and undergraduates. There is no application and no fee.
+          answer: Anyone working on chromatin, epigenetics, or nuclear biology at a New York–area institution — faculty, postdocs, graduate students, staff scientists, technicians, and undergraduates. There is no application.
         - question: Do I have to be at one of the listed institutions?
           answer: No. The steering committee happens to be drawn from eight institutions, but the club is open to the whole New York area. If you are nearby and you work on chromatin, you are in scope.
         - question: How do I get a talk at the symposium?
           answer: Submit an abstract. Talks and posters are selected from submitted abstracts, with priority given to early-career scientists — there is no separate nomination process, and established investigators are not given automatic slots.
         - question: Does it cost anything?
-          answer: No. The mailing list, the Slack forum, and the annual symposium are all free, including lunch at the symposium. Costs are covered by the host institution and by sponsors.
+          answer: The mailing list and the Slack forum are free. Every symposium so far has been free to attend, paid for by the host institution and by sponsors; the cost of a future meeting is announced with the meeting.
         - question: Can I attend remotely?
           answer: Seminar announcements on the mailing list include Zoom links where the host provides them. The annual symposium is an in-person event — the poster session and the hallway conversation are most of the point.
         - question: How can my company sponsor the symposium?
@@ -82,4 +82,16 @@ sections:
       css_class: "bg-gray-50 dark:bg-gray-900"
       spacing:
         padding: ['2.5rem', '0', '3rem', '0']
+
+  # About is a single page with no dropdown, so the two pages that used to
+  # sit under it in the navbar are linked from here instead. Without this
+  # they are reachable only from the footer.
+  - block: markdown
+    id: more
+    content:
+      text: |
+        More about the club: [how it started](/history/) &middot; [code of conduct](/code-of-conduct/)
+    design:
+      spacing:
+        padding: ['2rem', '0', '3rem', '0']
 ---

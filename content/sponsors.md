@@ -8,7 +8,7 @@ sections:
     content:
       title: Sponsors
       text: |
-        The symposium is **free to attend** — no registration fee, and lunch included — because host institutions and commercial sponsors cover the cost. For a meeting whose whole point is getting graduate students and postdocs in the room, that matters: a registration fee is exactly the barrier that keeps trainees away.
+        Every symposium so far has been **free to attend**, because host institutions and commercial sponsors have covered the cost. A registration fee would keep out the graduate students and postdocs the meeting is for.
     design:
       spacing:
         padding: ['3rem', '0', '1rem', '0']
@@ -56,7 +56,7 @@ sections:
     id: cta
     content:
       title: 'Support the symposium.'
-      text: 'A day of chromatin science, free at the door for every trainee in the city. Sponsorship is what makes that possible.'
+      text: 'A day of chromatin science, open to every trainee in the city. Sponsorship is what makes that possible.'
       button:
         text: 'Talk to the organizers'
         url: 'mailto:info@nycchromatinclub.org?subject=NYC%20Chromatin%20Club%20sponsorship'

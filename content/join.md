@@ -8,7 +8,9 @@ sections:
     content:
       title: Join the club
       text: |
-        Membership is free and open to anyone in the New York area working on chromatin, epigenetics, or nuclear biology. There is no application — sign up for the mailing list and you are in.
+        Open to anyone in the New York area working on chromatin, epigenetics or nuclear biology. There is no application — sign up for the mailing list and you are in.
+
+        {{< mailchimp button="Join the mailing list" >}}
     design:
       spacing:
         padding: ['3rem', '0', '0.5rem', '0']
@@ -63,7 +65,7 @@ sections:
     content:
       title: Sponsoring the symposium
       text: |
-        The symposium is free to attend because host institutions and commercial sponsors cover the venue, the catering, and the poster printing. Sponsors get signage, a table at the poster session, and acknowledgement in the program.
+        Host institutions and commercial sponsors cover the venue, the catering, and the poster printing, which is what has kept the symposium free to attend. Sponsors get signage, a table at the poster session, and acknowledgement in the program.
 
         If your company would like to sponsor, [get in touch](mailto:info@nycchromatinclub.org?subject=NYC%20Chromatin%20Club%20sponsorship) and the committee will send the current options.
     design:

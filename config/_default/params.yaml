@@ -138,7 +138,7 @@ hugoblox:
       policy: >-
         default-src 'self';
         base-uri 'self';
-        form-action 'self';
+        form-action 'self' https://*.list-manage.com;
         frame-ancestors 'none';
         object-src 'none';
         img-src 'self' data:;
@@ -150,3 +150,8 @@ hugoblox:
       report_only: false
     frame_options: deny
     permissions_policy: ""
+
+# Mailchimp signup — see layouts/_shortcodes/mailchimp.html.
+mailchimp:
+  action: ''
+  bot_field: ''

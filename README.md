@@ -22,7 +22,7 @@ Requires Hugo **extended** 0.158.0 and Go 1.21+ (Hugo pulls the theme as a Go mo
 | Homepage | `content/_index.md` |
 | Symposium and meeting pages | `content/events/<slug>/index.md` |
 | About, History, Speakers, Sponsors, Gallery, Join, Code of conduct | `content/*.md` |
-| Agendas | `content/events/<slug>/agenda.csv` |
+| Agendas | `content/events/<slug>/agenda.csv` (the /agenda/ page just links to them) |
 | Sponsor list | `data/sponsors.yaml` |
 | Gallery photo list | `data/gallery.yaml` |
 | Gallery image files | `assets/media/gallery/<year>/` |
@@ -30,6 +30,16 @@ Requires Hugo **extended** 0.158.0 and Go 1.21+ (Hugo pulls the theme as a Go mo
 | Logo, favicon, custom CSS | `assets/` |
 | Images referenced from raw HTML | `static/media/` |
 | Local theme overrides | `layouts/` |
+
+`layouts/_shortcodes/mailchimp.html` renders the mailing-list signup. Configure
+it once under `mailchimp:` in `config/_default/params.yaml` — `action` and
+`bot_field` both come out of Mailchimp's embedded-form code — and the form
+appears on `/join/` and `/subscribe/`. Until then those pages show a note to the
+organizers instead, so they are safe to publish. It posts the same fields as
+Mailchimp's own markup without pulling in Mailchimp's stylesheet and jQuery, so
+the site still makes no external request; `form-action` in the CSP already
+allows `list-manage.com`, which it must, or the browser blocks the submission
+silently.
 
 `layouts/_partials/hbx/blocks/` holds two blocks written for this site —
 `sponsors` and `gallery`. Both read from `data/`, so adding a sponsor or a photo
@@ -257,6 +267,13 @@ page HTML — fine for tens of photos, worth revisiting past a few hundred.
 attendees were told photos would be published, pull any photo on request, and
 don't post a slide or poster without the presenter's say-so.
 
+## The navigation
+
+Six top-level items, none of them a dropdown. `/history/` and
+`/code-of-conduct/` are reached from the bottom of the About page and from the
+footer rather than a submenu. `/speakers/` is still built and still linked from
+the Agenda page, but it is deliberately not in the navbar.
+
 ## Adding a person
 
 Create `data/authors/<slug>.yaml`:
@@ -280,7 +297,13 @@ user_groups:                # drives which team-showcase blocks show them
   - Steering Committee
 ```
 
-Drop a headshot at `assets/media/authors/<slug>.jpg` and it is picked up automatically.
+Drop a headshot at `assets/media/authors/<slug>.jpg` and it is picked up
+automatically — note that the filename must match the author's **slug**, which
+is not always their name (`steve-josefowicz.jpg`, not `steven-josefowicz.jpg`).
+Without one the theme falls back to a letter avatar.
+
+The steering-committee headshots are cropped from the organizing-committee slide
+of the club's own July 2025 intro deck.
 `user_groups` currently in use: `Steering Committee`, `2026 Keynote Speakers`, `2025 Keynote Speakers`.
 
 ## Outstanding content
@@ -303,6 +326,7 @@ Two 2025 sources disagree on the rooms — the program book says coffee and the
 reception were on the Central Courtyard, the final schedule says the Library
 Lawn Tent. The agenda lists neither, so nothing on the site depends on which is
 right; check with the organizers before adding them.
+- `data/authors/chenxu-zhu.yaml` — no headshot. The 2025 slide deck pictures Gamze Gürsoy in the New York Genome Center seat, which has since changed hands, so there is no photo of the current member to crop. Everyone else on the committee has one.
 - `content/history.md` — the 2020-23 entry describes the virtual era in general
   terms; the speaker list from those years and the date the Slack forum started
   are not recorded anywhere public.

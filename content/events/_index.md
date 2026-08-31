@@ -15,7 +15,7 @@ sections:
     content:
       title: Events
       text: |
-        The club's flagship event is the **annual summer symposium**, hosted on a rotating New York campus. Between symposia, the mailing list carries announcements and Zoom links for chromatin seminars across the participating institutions.
+        The club's main event is the **annual summer symposium**, hosted on a rotating New York campus. Between symposia, the mailing list carries announcements and Zoom links for chromatin seminars across the participating institutions.
     design:
       spacing:
         padding: ['3rem', '0', '0.5rem', '0']

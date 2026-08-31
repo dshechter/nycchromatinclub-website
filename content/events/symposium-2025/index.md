@@ -36,7 +36,7 @@ It was held in honor and memory of **C. David Allis**.
 
 **Bing Ren, PhD** — on three-dimensional genome organization, enhancer biology, and single-cell epigenomics.
 
-The rest of the program was drawn from submitted abstracts, with talks and a poster session over lunch.
+The rest of the program was drawn from submitted abstracts, with talks and a poster session.
 
 ## Agenda
 

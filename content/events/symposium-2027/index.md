@@ -1,6 +1,6 @@
 ---
 title: NYC Chromatin Club Symposium 2027
-summary: Summer 2027. Date, host campus, keynotes and abstract deadline to be announced.
+summary: Summer 2027. Date, host campus, keynotes, and abstract deadline to be announced.
 date: 2027-07-01
 # `lastmod` is set explicitly because the layout's "Last updated on" line
 # falls back to `date`, which here is a placeholder — without this the page
@@ -19,7 +19,7 @@ date_text: 'To be announced — summer 2027'
 show_date: false
 
 location: To be announced
-abstract: The 2027 gathering of the New York City chromatin community. Free to attend, with the program built from submitted abstracts.
+abstract: The 2027 gathering of the New York City chromatin community, with the program built from submitted abstracts.
 
 tags:
   - Symposium
@@ -43,16 +43,16 @@ registration_url: ''
 abstract_url: ''
 abstract_deadline: ''
 registration_closed: false
-registration_note: 'Registration is free. It opens in the spring, and goes to the mailing list first.'
+registration_note: 'Registration opens in the spring, and goes to the mailing list first.'
 ---
 
-The next symposium is planned for **summer 2027**. The date, the host campus, the keynote speakers and the abstract deadline all go out on the [mailing list](/join/) before they appear anywhere else.
+The next symposium is planned for **summer 2027**. The date, the host campus, the keynote speakers, and the abstract deadline all go out on the [mailing list](/join/) before they appear anywhere else.
 
 {{< event-actions >}}
 
 ## What to expect
 
-A full day, free at the door, on a rotating New York campus. Two keynote lectures, a program of selected talks, and a poster session over lunch. Talks and posters are chosen from **submitted abstracts**, with priority given to graduate students, postdocs, and new investigators — there is no invitation list to get onto.
+A full day on a rotating New York campus: two keynote lectures, a program of selected talks, and a poster session. Talks and posters are chosen from **submitted abstracts**, with priority given to graduate students, postdocs, and new investigators. There is no invitation list.
 
 ## Agenda
 
@@ -74,4 +74,4 @@ The running order is published here once the program is set. For a sense of the 
 
 ## Sponsoring
 
-The symposium is free because sponsors cover the room, the catering and the poster boards. If your company would like to support it, see [sponsors](/sponsors/).
+Sponsors cover the room, the catering, and the poster boards. If your company would like to support the symposium, see [sponsors](/sponsors/).
