@@ -66,7 +66,7 @@ sections:
             <div class="ncc-tl-year">2027</div>
             <div class="ncc-tl-body">
               <h3>Fourth symposium</h3>
-              <p>Planned for summer 2027. The date, the host campus, and the abstract deadline go out on the mailing list first.</p>
+              <p>Planned for summer 2027. The date, the host campus, and the abstract deadline are announced on the mailing list.</p>
               <p><a href="/join/">Join the mailing list &rarr;</a></p>
             </div>
           </li>

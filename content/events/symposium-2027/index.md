@@ -43,16 +43,16 @@ registration_url: ''
 abstract_url: ''
 abstract_deadline: ''
 registration_closed: false
-registration_note: 'Registration opens in the spring, and goes to the mailing list first.'
+registration_note: 'Registration opens in the spring.'
 ---
 
-The next symposium is planned for **summer 2027**. The date, the host campus, the keynote speakers, and the abstract deadline all go out on the [mailing list](/join/) before they appear anywhere else.
+The next symposium is planned for **summer 2027**. The date, the host campus, the keynote speakers, and the abstract deadline are announced on the [mailing list](/join/).
 
 {{< event-actions >}}
 
 ## What to expect
 
-A full day on a rotating New York campus: two keynote lectures, a program of selected talks, and a poster session. Talks and posters are chosen from **submitted abstracts**, with priority given to graduate students, postdocs, and new investigators. There is no invitation list.
+A full day on a rotating New York campus: keynote speakers, a program of selected talks, and a poster session. Talks and posters are chosen from **submitted abstracts**, with priority given to graduate students, postdocs, and new investigators. There is no invitation list.
 
 ## Agenda
 

@@ -7,7 +7,7 @@ sections:
     content:
       title: Symposium speakers
       text: |
-        Each symposium is anchored by two keynote lectures. Keynotes for the 2027 meeting are announced on the mailing list in the spring. The rest of the program — the selected talks and the poster session — is built from **submitted abstracts**, with priority given to graduate students, postdocs, and new investigators.
+        Each symposium has keynote speakers. Those for 2027 are announced in the spring. The rest of the program — the selected talks and the poster session — is built from **submitted abstracts**, with priority given to graduate students, postdocs, and new investigators.
     design:
       spacing:
         padding: ['3rem', '0', '1rem', '0']

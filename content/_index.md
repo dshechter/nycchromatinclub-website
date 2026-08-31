@@ -39,7 +39,7 @@ sections:
           <p class="ncc-hero-sub">Summer 2027 &middot; New York City</p>
 
           <p class="ncc-hero-lead">
-            Two keynotes, short talks picked from submitted abstracts, and a
+            Keynote speakers, talks picked from submitted abstracts, and a
             poster session.
           </p>
 
@@ -85,7 +85,7 @@ sections:
       # directly above this band.
       title: 'Save the date'
       text: ''
-      fallback_text: 'The 2027 date goes out on the mailing list first.'
+      fallback_text: 'The 2027 date has not been announced yet.'
       elapsed_text: 'The symposium is under way.'
       button:
         text: 'Get symposium announcements'
@@ -152,7 +152,7 @@ sections:
     content:
       title: Agenda
       text: |
-        Two keynotes, short talks picked from submitted abstracts, and a poster session. Every symposium keeps its own running order:
+        Keynote speakers, talks picked from submitted abstracts, and a poster session. Every symposium keeps its own running order:
 
         - [**2027**](/events/symposium-2027/) · summer, date to be announced · registration and abstracts open in the spring
         - [**2026**](/events/symposium-2026/) · Columbia University Irving Medical Center · [agenda](/events/symposium-2026/#agenda)
@@ -204,7 +204,7 @@ sections:
     id: join-cta
     content:
       title: 'Chromatin in New York? Come join us.'
-      text: 'The mailing list is open to anyone in the New York area working on chromatin, epigenetics, or nuclear biology. Sign up and the symposium date, the abstract deadline, and seminar Zoom links reach you first.'
+      text: 'The mailing list is open to anyone in the New York area working on chromatin, epigenetics, or nuclear biology. It carries the symposium date, the abstract deadline, and seminar Zoom links.'
       button:
         text: 'Join the mailing list'
         url: '/join/'

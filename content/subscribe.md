@@ -9,7 +9,7 @@ The club's flyers and posters point here, so this page exists at the address pri
 
 ## Join the mailing list
 
-The mailing list is how everything reaches the community first — the symposium date, the abstract deadline, the registration link, and seminar announcements from across the participating institutions.
+The mailing list carries the symposium date, the abstract deadline, the registration link, and seminar announcements from across the participating institutions.
 
 {{< mailchimp button="Subscribe" >}}
 

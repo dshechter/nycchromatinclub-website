@@ -16,7 +16,7 @@ address:
   postcode: '10032'
   country: United States
 
-abstract: The 2026 gathering of the New York City chromatin community — two keynote lectures, and a program of talks and posters selected from submitted abstracts.
+abstract: The 2026 gathering of the New York City chromatin community — keynote lectures, and a program of talks and posters selected from submitted abstracts.
 
 authors:
   - brian-strahl
@@ -54,7 +54,7 @@ The 2026 symposium was held at the **Vagelos Education Center**, Columbia Univer
 
 ## Program
 
-Sixteen talks across four moderated sessions, and a two-part poster session over happy hour. Everything other than the two keynotes was drawn from **submitted abstracts**, with priority given to graduate students, postdocs, and new investigators — the abstract deadline was June 5, 2026.
+Sixteen talks across four moderated sessions, and a two-part poster session over happy hour. Everything other than the keynotes was drawn from **submitted abstracts**, with priority given to graduate students, postdocs, and new investigators — the abstract deadline was June 5, 2026.
 
 <div class="ncc-schedule">
 
