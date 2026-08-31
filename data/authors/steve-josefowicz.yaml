@@ -4,7 +4,7 @@ weight: 4
 name:
   display: Steven Josefowicz
   family: Josefowicz
-role: Steering Committee
+role: Organizing Committee
 bio: Chromatin regulation of immune cell identity and innate immune memory.
 affiliations:
   - name: Weill Cornell Medicine
@@ -14,4 +14,4 @@ interests:
   - Innate immune memory
   - Signal-dependent histone modification
 user_groups:
-  - Steering Committee
+  - Organizing Committee

@@ -14,6 +14,6 @@ The NYC Chromatin Club exists so that scientists across the city can talk to eac
 
 ## Reporting
 
-If you experience or witness a problem at a club event, contact any member of the [steering committee](/about/#steering-committee) in person, or email <info@nycchromatinclub.org>. Reports will be handled discreetly.
+If you experience or witness a problem at a club event, contact any member of the [organizing committee](/about/#organizing-committee) in person, or email <info@nycchromatinclub.org>. Reports will be handled discreetly.
 
 The committee may ask anyone violating this code to leave an event, and may decline to admit them to future ones.

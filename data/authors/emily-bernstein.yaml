@@ -4,7 +4,7 @@ weight: 2
 name:
   display: Emily Bernstein
   family: Bernstein
-role: Steering Committee
+role: Organizing Committee
 bio: Histone variants and chromatin regulation in cancer.
 affiliations:
   - name: Icahn School of Medicine at Mount Sinai
@@ -14,5 +14,5 @@ interests:
   - Chromatin and cancer
   - Melanoma epigenetics
 user_groups:
-  - Steering Committee
+  - Organizing Committee
   - 2026 Keynote Speakers

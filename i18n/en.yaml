@@ -1,0 +1,7 @@
+# Local overrides of the theme's English strings.
+#
+# The kit hardcodes first-person copy in places, which reads oddly on a club
+# site: the contact block's social heading is "Find me on". Overriding the key
+# is cheaper than forking the 500-line block to change three words.
+- id: block_contact_follow_me
+  translation: Find us on

@@ -39,7 +39,7 @@ reintroduce Sass.
 | Sponsor list | `data/sponsors.yaml` |
 | Gallery photo list | `data/gallery.yaml` |
 | Gallery image files | `assets/media/gallery/<year>/` |
-| Steering committee and speaker profiles | `data/authors/<slug>.yaml` |
+| Organizing committee and speaker profiles | `data/authors/<slug>.yaml` |
 | Logo, favicon, custom CSS | `assets/` |
 | Images referenced from raw HTML | `static/media/` |
 | Local theme overrides | `layouts/` |
@@ -67,7 +67,7 @@ Two things to know before editing it:
 - The dropdown and the participating-institutions list on `/about/` **disagree**,
   and both are reproduced as their owners maintain them. Mailchimp offers
   CUNY/Hunter/CCNY, which `/about/` does not list, and `/about/` lists the New
-  York Genome Center, which Mailchimp does not offer — even though a steering
+  York Genome Center, which Mailchimp does not offer — even though an organizing
   committee member sits there. CUNY speakers appear in the 2024 and 2025
   agendas. Worth reconciling; not something to guess at from the repo.
 
@@ -318,7 +318,7 @@ weight: 3                   # manual ordering within a group
 name:
   display: Jane Doe
   family: Doe
-role: Steering Committee
+role: Organizing Committee
 bio: One or two sentences.
 affiliations:
   - name: Some University
@@ -327,7 +327,7 @@ interests:
   - Topic one
   - Topic two
 user_groups:                # drives which team-showcase blocks show them
-  - Steering Committee
+  - Organizing Committee
 ```
 
 Drop a headshot at `assets/media/authors/<slug>.jpg` and it is picked up
@@ -335,9 +335,9 @@ automatically — note that the filename must match the author's **slug**, which
 is not always their name (`steve-josefowicz.jpg`, not `steven-josefowicz.jpg`).
 Without one the theme falls back to a letter avatar.
 
-The steering-committee headshots are cropped from the organizing-committee slide
+The organizing-committee headshots are cropped from the organizing-committee slide
 of the club's own July 2025 intro deck.
-`user_groups` currently in use: `Steering Committee`, `2026 Keynote Speakers`, `2025 Keynote Speakers`.
+`user_groups` currently in use: `Organizing Committee`, `2026 Keynote Speakers`, `2025 Keynote Speakers`.
 
 ## Outstanding content
 
@@ -360,9 +360,9 @@ reception were on the Central Courtyard, the final schedule says the Library
 Lawn Tent. The agenda lists neither, so nothing on the site depends on which is
 right; check with the organizers before adding them.
 - `data/authors/chenxu-zhu.yaml` — no headshot. The 2025 slide deck pictures Gamze Gürsoy in the New York Genome Center seat, which has since changed hands, so there is no photo of the current member to crop. Everyone else on the committee has one.
-- `content/history.md` — the 2020-23 entry describes the virtual era in general
-  terms; the speaker list from those years and the date the Slack forum started
-  are not recorded anywhere public.
+- `content/history.md` — the online era is dated 2020-22 and the venues are
+  recorded on `/join/`, but the speaker list from those years, what happened in
+  2023, and the date the Slack forum started are still not written down anywhere.
 - `info@nycchromatinclub.org` is used throughout as the contact address. Change it everywhere if that is not the right inbox.
 
 ## Deploying

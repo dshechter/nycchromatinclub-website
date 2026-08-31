@@ -50,7 +50,7 @@ sections:
 
           <dl class="ncc-hero-stats">
             <div><dt>Symposia</dt><dd>3</dd></div>
-            <div><dt>Institutions</dt><dd>8</dd></div>
+            <div><dt>Institutions</dt><dd>10</dd></div>
             <div><dt>Founded</dt><dd>2020</dd></div>
           </dl>
         </div>

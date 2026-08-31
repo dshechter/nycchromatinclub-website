@@ -4,7 +4,7 @@ weight: 1
 name:
   display: Karim-Jean Armache
   family: Armache
-role: Steering Committee
+role: Organizing Committee
 bio: Structural biology of chromatin and nucleosome recognition.
 affiliations:
   - name: NYU Grossman School of Medicine
@@ -14,4 +14,4 @@ interests:
   - Structural biology
   - Nucleosome recognition
 user_groups:
-  - Steering Committee
+  - Organizing Committee

@@ -4,7 +4,7 @@ weight: 3
 name:
   display: Yael David
   family: David
-role: Steering Committee
+role: Organizing Committee
 bio: Chemical biology approaches to histone modification and chromatin.
 affiliations:
   - name: Memorial Sloan Kettering Cancer Center
@@ -14,4 +14,4 @@ interests:
   - Histone modifications
   - Protein engineering
 user_groups:
-  - Steering Committee
+  - Organizing Committee

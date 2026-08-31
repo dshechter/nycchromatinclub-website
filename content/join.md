@@ -65,7 +65,7 @@ sections:
     content:
       title: Sponsoring the symposium
       text: |
-        Host institutions and commercial sponsors cover the venue, the catering, and the poster printing, which is what has kept the symposium free to attend. Sponsors get signage, a table at the poster session, and acknowledgement in the program.
+        Host institutions and commercial sponsors cover the venue, the catering, and the poster session, which is what has kept the symposium free to attend. Sponsors get signage, a table at the poster session, and acknowledgement in the program.
 
         If your company would like to sponsor, [get in touch](mailto:info@nycchromatinclub.org?subject=NYC%20Chromatin%20Club%20sponsorship) and the committee will send the current options.
     design:
@@ -84,6 +84,8 @@ sections:
           - 'The symposium rotates between New York campuses.'
           - '2026: Columbia University Irving Medical Center'
           - '2025: Albert Einstein College of Medicine'
+          - '2024: Icahn School of Medicine at Mount Sinai'
+          - '2020-2022: online meetings'
       email: info@nycchromatinclub.org
       social:
         - icon: brands/x

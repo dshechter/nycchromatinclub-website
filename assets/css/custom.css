@@ -157,6 +157,35 @@ h1, .prose h1 {
   border-left-color: var(--ncc-orange);
 }
 
+/* Each institution links to its homepage. The whole tile is the target, and
+   the underline is dropped so ten of them in a grid do not read as a wall of
+   rules — the tile's hover state carries the affordance instead. */
+.ncc-institutions li:has(a) {
+  padding: 0;
+}
+
+.ncc-institutions a {
+  display: block;
+  padding: 0.75rem 1rem;
+  color: inherit;
+  text-decoration: none;
+}
+
+.ncc-institutions li:hover {
+  border-color: var(--ncc-orange);
+}
+
+.ncc-institutions a:hover,
+.ncc-institutions a:focus-visible {
+  color: var(--ncc-navy);
+  text-decoration: underline;
+}
+
+.dark .ncc-institutions a:hover,
+.dark .ncc-institutions a:focus-visible {
+  color: #fff;
+}
+
 /* Stat cards on the homepage inherit the theme's foreground so they stay
    readable in both light and dark mode. */
 .ncc-stat-card,
@@ -1117,4 +1146,23 @@ a.aspect-square:not(:has(img)) > div {
 .dark .ncc-mc select {
   background: rgba(255, 255, 255, 0.06);
   border-color: rgba(255, 255, 255, 0.25);
+}
+
+/* -------------------------------------------------------------------
+   Home page, "What the club does": centre the three callouts.
+
+   The features block is a Preact component hydrated at runtime, so there
+   is no markup in this repo to add classes to — these target the classes
+   it renders. The heading and intro are centred by the block already;
+   this centres the three items under it.
+   ------------------------------------------------------------------- */
+
+#what-we-do h3,
+#what-we-do p {
+  text-align: center;
+}
+
+/* The icon sits in a fixed-size circle, so centring text is not enough. */
+#what-we-do .rounded-full {
+  margin-inline: auto;
 }

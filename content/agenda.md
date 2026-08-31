@@ -12,7 +12,7 @@ sections:
     content:
       title: Agenda
       text: |
-        Every symposium runs to the same shape: two keynote lectures, short talks selected from submitted abstracts, and a poster session. Sessions are chaired by members of the [steering committee](/about/), and most of the speaking slots go to graduate students and postdocs.
+        Every symposium runs to the same shape: two keynote lectures, short talks selected from submitted abstracts, and a poster session. Sessions are chaired by members of the [organizing committee](/about/), and most of the speaking slots go to graduate students and postdocs.
 
         Each meeting keeps its own running order, so past programs stay online.
 

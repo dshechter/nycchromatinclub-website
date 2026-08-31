@@ -4,7 +4,7 @@ weight: 5
 name:
   display: Chao Lu
   family: Lu
-role: Steering Committee
+role: Organizing Committee
 bio: How metabolism shapes the chromatin landscape and cell fate.
 affiliations:
   - name: Columbia University
@@ -14,4 +14,4 @@ interests:
   - Oncohistones
   - Cell fate regulation
 user_groups:
-  - Steering Committee
+  - Organizing Committee

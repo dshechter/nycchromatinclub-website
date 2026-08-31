@@ -28,7 +28,7 @@ sections:
           </li>
 
           <li>
-            <div class="ncc-tl-year">2020&ndash;23</div>
+            <div class="ncc-tl-year">2020&ndash;22</div>
             <div class="ncc-tl-body">
               <h3>It outlived the reason for it</h3>
               <p>The virtual format turned out to solve a problem that predated the pandemic: a postdoc in Manhattan and a graduate student in the Bronx had no standing way to hear each other's work. The club kept going after the campuses reopened, added a Slack forum for the between-meeting conversation, and grew a mailing list carrying seminar announcements across institutions that had never shared one.</p>
@@ -38,8 +38,8 @@ sections:
           <li>
             <div class="ncc-tl-year">2024</div>
             <div class="ncc-tl-body">
-              <h3>First in-person symposium</h3>
-              <p>Four years in, the club met in person for the first time — a full day of talks and posters, with the program built from submitted abstracts rather than an invitation list. That principle has held ever since.</p>
+              <h3>First in-person symposium, at Mount Sinai</h3>
+              <p>Four years in, the club met in person for the first time, at the Icahn School of Medicine at Mount Sinai — a full day of talks and posters, with the program built from submitted abstracts rather than an invitation list. That principle has held ever since.</p>
               <p><a href="/events/symposium-2024/">2024 Symposium &rarr;</a></p>
             </div>
           </li>
@@ -57,7 +57,7 @@ sections:
             <div class="ncc-tl-year">2026</div>
             <div class="ncc-tl-body">
               <h3>Third symposium, at Columbia</h3>
-              <p>Washington Heights hosted, with keynotes from <strong>Brian Strahl</strong> and <strong>Emily Bernstein</strong>. By now the steering committee spans eight institutions across the city.</p>
+              <p>Washington Heights hosted, with keynotes from <strong>Brian Strahl</strong> and <strong>Emily Bernstein</strong>. By now the organizing committee is drawn from eight institutions across the city.</p>
               <p><a href="/events/symposium-2026/">2026 Symposium &rarr;</a></p>
             </div>
           </li>

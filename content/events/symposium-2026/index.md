@@ -50,7 +50,7 @@ The 2026 symposium was held at the **Vagelos Education Center**, Columbia Univer
 
 **Brian Strahl, PhD** — Professor of Biochemistry and Biophysics, UNC School of Medicine. Co-author of the histone code hypothesis; his lab works on how chromatin modifications are written, read, and coupled to transcription.
 
-**Emily Bernstein, PhD** — Professor of Oncological Sciences, Icahn School of Medicine at Mount Sinai, and a member of the club's steering committee. Her lab studies histone variants and chromatin regulation in cancer, with a focus on melanoma.
+**Emily Bernstein, PhD** — Professor of Oncological Sciences, Icahn School of Medicine at Mount Sinai, and a member of the club's organizing committee. Her lab studies histone variants and chromatin regulation in cancer, with a focus on melanoma.
 
 ## Program
 

@@ -4,7 +4,7 @@ weight: 8
 name:
   display: Chenxu Zhu
   family: Zhu
-role: Steering Committee
+role: Organizing Committee
 bio: Single-cell and multi-omic technologies for mapping gene regulation.
 affiliations:
   - name: New York Genome Center
@@ -14,4 +14,4 @@ interests:
   - Multi-omic profiling
   - Gene regulation
 user_groups:
-  - Steering Committee
+  - Organizing Committee
