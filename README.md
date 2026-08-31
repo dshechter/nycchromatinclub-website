@@ -12,7 +12,20 @@ pnpm dev          # http://localhost:1313
 pnpm build        # production build into public/
 ```
 
-Requires Hugo **extended** 0.158.0 and Go 1.21+ (Hugo pulls the theme as a Go module).
+Built and tested with Hugo 0.158.0 and Go 1.21+ (Hugo pulls the theme as a Go
+module). Netlify is pinned to that exact version in `netlify.toml`, which is what
+actually builds the site; `config/_default/module.yaml` sets `hugoVersion.min` as
+a local guard, so an older Hugo says so instead of quietly producing a build that
+differs from production. Note that Hugo treats a version mismatch as a **warning,
+not an error** — the build still completes. Add `--panicOnWarning` if you want it
+to fail, bearing in mind that makes every other warning fatal too.
+
+**Extended is not required**, despite what this file used to say. The blox module
+ships no `.scss` and calls no `toCSS` — styling goes through the Tailwind CLI —
+and a cold build with non-extended 0.158.0 (with `resources/` and the Hugo cache
+both cleared) produces byte-identical output, all 28 WebP files included. Use
+extended if you have it; it is a superset and a future theme bump could
+reintroduce Sass.
 
 ## Where things live
 

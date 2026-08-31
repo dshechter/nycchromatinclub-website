@@ -5,3 +5,7 @@ resources/
 *.lock
 err.log
 hugo_stats.json
+# Hugo rewrites this on every build with absolute paths into whatever machine's
+# module cache built the site, so it produces a spurious diff for every
+# contributor. It only feeds editor autocomplete for the theme's JS.
+assets/jsconfig.json
