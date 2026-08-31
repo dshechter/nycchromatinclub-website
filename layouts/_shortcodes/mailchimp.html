@@ -1,30 +1,35 @@
 {{/*
-  Mailchimp signup form.
+  Mailing-list signup, posting to Mailchimp.
 
       {{< mailchimp >}}
-      {{< mailchimp button="Get symposium announcements" >}}
+      {{< mailchimp button="Join the mailing list" >}}
 
-  Configured once in config/_default/params.yaml:
+  Configured under `mailchimp:` in config/_default/params.yaml — the action URL,
+  the honeypot field name, and the institution list. All three come out of the
+  embed code Mailchimp gives you (Audience -> Signup forms -> Embedded form).
 
-      mailchimp:
-        action: 'https://nycchromatinclub.us10.list-manage.com/subscribe/post?u=XXXX&id=YYYY'
-        bot_field: 'b_XXXX_YYYY'
+  This posts the same field names as Mailchimp's own markup, from the site's own
+  form, so the audience fills in exactly as it would from their embed:
 
-  Both come out of the embed code Mailchimp gives you (Audience → Signup forms
-  → Embedded form). `action` is the form's action URL; `bot_field` is the name
-  of the input inside the `aria-hidden="true"` div near the bottom — Mailchimp's
-  honeypot, which has to be posted empty or the signup is treated as a bot.
+      EMAIL          required
+      FNAME, LNAME   optional
+      MMERGE5        "Who is the Principal Investigator?"
+      group[17769]   institution — the value is Mailchimp's group bitmask,
+                     not a name, so keep the numbers as they are
+      b_<u>_<id>     honeypot; must post empty or the signup is dropped
 
-  Rather than pasting Mailchimp's own markup, which drags in its stylesheet and
-  jQuery from external hosts, this posts the same fields from the site's own
-  form. Nothing is fetched from Mailchimp, so the CSP stays tight and the page
-  makes no external request until someone actually submits.
+  What is deliberately NOT carried over from the embed code: the stylesheet from
+  cdn-images.mailchimp.com, and mc-validate.js from s3.amazonaws.com. Both are
+  external requests the site's CSP does not allow, and the form does not need
+  them — mc-validate only does client-side validation, which `required` and
+  `type="email"` already cover. The form posts and the audience updates without
+  either. Keeping them out is why the site still makes no third-party request.
 
-  Note that `form-action` in the CSP (params.yaml) must allow list-manage.com or
-  the browser silently blocks the submission.
+  `form-action` in the CSP (params.yaml) must allow list-manage.com, or the
+  browser blocks the submission with no visible error.
 
-  With no `action` configured the form is replaced by a note to the organizers,
-  so the page is safe to publish before the list exists.
+  With no `action` configured this renders a note to the organizers instead, so
+  the page is safe to publish before the list exists.
 */}}
 {{ $mc := site.Params.mailchimp | default dict }}
 {{ $action := $mc.action | default "" }}
@@ -32,18 +37,47 @@
 
 {{ if $action }}
   <form class="ncc-mc" action="{{ $action }}" method="post" target="_blank" novalidate>
-    <label class="ncc-mc-label" for="ncc-mc-email">Email address</label>
-    <div class="ncc-mc-row">
-      <input class="ncc-mc-input" type="email" name="EMAIL" id="ncc-mc-email"
-             required autocomplete="email" placeholder="you@institution.edu">
-      <button class="ncc-mc-btn" type="submit" name="subscribe">{{ $button }}</button>
+    <div class="ncc-mc-field">
+      <label for="mce-EMAIL">Email address <span class="ncc-mc-req" aria-hidden="true">*</span></label>
+      <input type="email" name="EMAIL" id="mce-EMAIL" required autocomplete="email">
     </div>
+
+    <div class="ncc-mc-pair">
+      <div class="ncc-mc-field">
+        <label for="mce-FNAME">First name</label>
+        <input type="text" name="FNAME" id="mce-FNAME" autocomplete="given-name">
+      </div>
+      <div class="ncc-mc-field">
+        <label for="mce-LNAME">Last name</label>
+        <input type="text" name="LNAME" id="mce-LNAME" autocomplete="family-name">
+      </div>
+    </div>
+
+    <div class="ncc-mc-field">
+      <label for="mce-MMERGE5">Who is your principal investigator?</label>
+      <input type="text" name="MMERGE5" id="mce-MMERGE5">
+    </div>
+
+    {{ with $mc.institutions }}
+      <div class="ncc-mc-field">
+        <label for="mce-institution">What institution are you affiliated with?</label>
+        <select name="group[{{ $mc.institution_group }}]" id="mce-institution">
+          <option value=""></option>
+          {{ range . }}
+            <option value="{{ .value }}">{{ .label }}</option>
+          {{ end }}
+        </select>
+      </div>
+    {{ end }}
+
     {{ with $mc.bot_field }}
       {{/* Mailchimp's honeypot: real people never see it, bots fill it in. */}}
       <div aria-hidden="true" style="position:absolute;left:-5000px">
         <input type="text" name="{{ . }}" tabindex="-1" value="">
       </div>
     {{ end }}
+
+    <button class="ncc-mc-btn" type="submit" name="subscribe">{{ $button }}</button>
   </form>
 {{ else }}
   <p class="ncc-mc-todo">

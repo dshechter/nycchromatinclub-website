@@ -151,7 +151,31 @@ hugoblox:
     frame_options: deny
     permissions_policy: ""
 
-# Mailchimp signup — see layouts/_shortcodes/mailchimp.html.
+# Mailchimp signup — rendered by layouts/_shortcodes/mailchimp.html on /join/
+# and /subscribe/. Everything here comes from the embed code Mailchimp gives you
+# (Audience -> Signup forms -> Embedded form); the shortcode posts the same
+# field names from the site's own form so the audience fills in identically.
+#
+# NOTE: `form-action` in the CSP above must allow list-manage.com, or the
+# browser blocks the submission with no visible error.
 mailchimp:
-  action: ''
-  bot_field: ''
+  action: 'https://nycchromatinclub.us10.list-manage.com/subscribe/post?u=050f3f661c96c392b92d5ab06&id=90d0569874&f_id=009f44e4f0'
+
+  # Mailchimp's honeypot. It has to post empty or the signup is treated as a bot.
+  bot_field: 'b_050f3f661c96c392b92d5ab06_90d0569874'
+
+  # The audience's institution group. `value` is Mailchimp's group bitmask, not
+  # a name — keep the numbers exactly as they are or signups land in the wrong
+  # group. Edit the list in Mailchimp first, then mirror it here.
+  institution_group: 17769
+  institutions:
+    - { value: '1',   label: 'Columbia' }
+    - { value: '2',   label: 'Weill Cornell' }
+    - { value: '4',   label: 'Einstein' }
+    - { value: '8',   label: 'MSKCC' }
+    - { value: '16',  label: 'NYU' }
+    - { value: '32',  label: 'Rockefeller' }
+    - { value: '64',  label: 'CUNY/Hunter/CCNY' }
+    - { value: '128', label: 'Mt. Sinai' }
+    - { value: '256', label: 'Other' }
+    - { value: '512', label: 'Other NYC institution' }

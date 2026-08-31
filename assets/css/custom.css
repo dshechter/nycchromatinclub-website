@@ -1045,25 +1045,34 @@ a.aspect-square:not(:has(img)) > div {
   max-width: 34rem;
 }
 
-.ncc-mc-label {
+.ncc-mc-field {
+  margin-bottom: 1rem;
+}
+
+.ncc-mc-pair {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(12rem, 100%), 1fr));
+  gap: 0 1rem;
+}
+
+.ncc-mc label {
   display: block;
-  margin-bottom: 0.4rem;
+  margin-bottom: 0.35rem;
   font-size: 0.85rem;
   font-weight: 600;
   letter-spacing: 0.02em;
   opacity: 0.75;
 }
 
-.ncc-mc-row {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.6rem;
+.ncc-mc-req {
+  color: var(--ncc-orange);
 }
 
-.ncc-mc-input {
-  flex: 1 1 16rem;
-  min-width: 0;
-  padding: 0.8rem 1rem;
+.ncc-mc input,
+.ncc-mc select {
+  width: 100%;
+  padding: 0.7rem 0.9rem;
+  font: inherit;
   font-size: 1rem;
   color: inherit;
   background: var(--hb-color-background, #fff);
@@ -1071,14 +1080,17 @@ a.aspect-square:not(:has(img)) > div {
   border-radius: 0.55rem;
 }
 
-.ncc-mc-input:focus {
+.ncc-mc input:focus,
+.ncc-mc select:focus {
   outline: 2px solid var(--ncc-orange);
   outline-offset: 1px;
   border-color: transparent;
 }
 
 .ncc-mc-btn {
-  padding: 0.8rem 1.6rem;
+  margin-top: 0.35rem;
+  padding: 0.8rem 1.75rem;
+  font: inherit;
   font-size: 1rem;
   font-weight: 700;
   color: #fff;
@@ -1101,7 +1113,8 @@ a.aspect-square:not(:has(img)) > div {
   border-radius: 0 0.4rem 0.4rem 0;
 }
 
-.dark .ncc-mc-input {
+.dark .ncc-mc input,
+.dark .ncc-mc select {
   background: rgba(255, 255, 255, 0.06);
   border-color: rgba(255, 255, 255, 0.25);
 }

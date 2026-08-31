@@ -14,9 +14,8 @@ The mailing list is how everything reaches the community first — the symposium
 {{< mailchimp button="Subscribe" >}}
 
 <!--
-  The form above is the {{< mailchimp >}} shortcode. Configure it once under
-  `mailchimp:` in config/_default/params.yaml and it appears here and on
-  /join/; until then both pages show a note instead.
+  The form above is the {{< mailchimp >}} shortcode, configured under
+  `mailchimp:` in config/_default/params.yaml. The same form is on /join/.
 
   Keep this page at /subscribe/ whatever the club uses — the printed flyers
   point at it and cannot be reissued.

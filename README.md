@@ -31,15 +31,35 @@ Requires Hugo **extended** 0.158.0 and Go 1.21+ (Hugo pulls the theme as a Go mo
 | Images referenced from raw HTML | `static/media/` |
 | Local theme overrides | `layouts/` |
 
-`layouts/_shortcodes/mailchimp.html` renders the mailing-list signup. Configure
-it once under `mailchimp:` in `config/_default/params.yaml` — `action` and
-`bot_field` both come out of Mailchimp's embedded-form code — and the form
-appears on `/join/` and `/subscribe/`. Until then those pages show a note to the
-organizers instead, so they are safe to publish. It posts the same fields as
-Mailchimp's own markup without pulling in Mailchimp's stylesheet and jQuery, so
-the site still makes no external request; `form-action` in the CSP already
-allows `list-manage.com`, which it must, or the browser blocks the submission
-silently.
+`layouts/_shortcodes/mailchimp.html` renders the mailing-list signup on `/join/`
+and `/subscribe/`, configured under `mailchimp:` in
+`config/_default/params.yaml`. It posts the audience's real field names —
+`EMAIL`, `FNAME`, `LNAME`, `MMERGE5` (the PI), and the institution group — from
+the site's own form, so the audience fills in exactly as it would from
+Mailchimp's embed.
+
+What is deliberately left out of the embed code is the stylesheet from
+`cdn-images.mailchimp.com` and `mc-validate.js` from `s3.amazonaws.com`. Neither
+is needed — `mc-validate` only does client-side validation that `required` and
+`type="email"` already cover — and both are external requests the CSP does not
+allow. Leaving them out is why the site still makes no third-party request.
+`form-action` in the CSP must keep allowing `list-manage.com`, or the browser
+blocks the submission with no visible error.
+
+Two things to know before editing it:
+
+- The institution `value`s are Mailchimp's **group bitmask**, not names. Change
+  the list in Mailchimp first and mirror it here; a number that does not exist
+  in the audience files signups into the wrong group or none at all.
+- The dropdown and the participating-institutions list on `/about/` **disagree**,
+  and both are reproduced as their owners maintain them. Mailchimp offers
+  CUNY/Hunter/CCNY, which `/about/` does not list, and `/about/` lists the New
+  York Genome Center, which Mailchimp does not offer — even though a steering
+  committee member sits there. CUNY speakers appear in the 2024 and 2025
+  agendas. Worth reconciling; not something to guess at from the repo.
+
+Clear `action` and the form is replaced by a note to the organizers, so the
+pages stay publishable if the audience is ever retired.
 
 `layouts/_partials/hbx/blocks/` holds two blocks written for this site —
 `sponsors` and `gallery`. Both read from `data/`, so adding a sponsor or a photo
