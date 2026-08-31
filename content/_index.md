@@ -18,8 +18,10 @@ sections:
   #
   # The background is generated from the club logo's own skyline (see
   # assets/media/hero-skyline.build.py) so the art is the brand, not stock
-  # photography. The wordmark is a white knockout of the same logo, minus
-  # its skyline, which would otherwise be drawn twice.
+  # photography. Over it sits the real lockup — coloured roundels, the
+  # nucleosome as the "o", the lowercase wordmark in white — built by
+  # assets/media/logo/lockup-dark.build.py. The logo is the largest thing
+  # in the hero; the headline is deliberately set well under it.
   # ------------------------------------------------------------------
   - block: markdown
     id: hero
@@ -27,19 +29,18 @@ sections:
       title: ''
       text: |
         <div class="ncc-hero ncc-wide">
-          <img class="ncc-hero-wordmark" src="/media/logo/wordmark-white.png"
-               alt="NYC Chromatin Club" width="1503" height="145">
+          <img class="ncc-hero-wordmark" src="/media/logo/lockup-dark.png"
+               alt="NYC Chromatin Club" width="3888" height="532">
 
           <p class="ncc-hero-kicker">Founded 2020 &middot; Eight institutions &middot; Five boroughs</p>
 
-          <h1 class="ncc-hero-title">4th Annual<br>Symposium</h1>
+          <h1 class="ncc-hero-title">Symposium 2027</h1>
 
           <p class="ncc-hero-sub">Summer 2027 &middot; New York City</p>
 
           <p class="ncc-hero-lead">
-            A full day of chromatin science &mdash; two keynotes, selected talks and a poster
-            session, with the program built from submitted abstracts. Free at the door,
-            lunch included.
+            Two keynotes, short talks picked from submitted abstracts, and a poster
+            session over lunch. Free to attend.
           </p>
 
           <p class="ncc-hero-actions">
@@ -85,8 +86,8 @@ sections:
       # directly above this band.
       title: 'Save the date'
       text: ''
-      fallback_text: 'The 2027 date is being set now — it goes to the mailing list first.'
-      elapsed_text: 'The symposium is under way — see you there.'
+      fallback_text: 'The 2027 date goes out on the mailing list first.'
+      elapsed_text: 'The symposium is under way.'
       text_after: 'Free to attend, as always.'
       button:
         text: 'Get symposium announcements'
@@ -101,16 +102,16 @@ sections:
     id: what-we-do
     content:
       title: What the club does
-      text: 'The club exists to make a city full of chromatin labs behave like one department — so that a graduate student at Einstein knows what a postdoc at Rockefeller is working on, and can just email them.'
+      text: 'Chromatin labs across New York, in one community. A graduate student at Einstein should know what a postdoc at Rockefeller is working on.'
       items:
-        - name: An annual symposium
-          description: A full day of talks and posters each summer, hosted on a rotating campus. Speakers and posters are selected from submitted abstracts, so the program reflects what the community is actually doing this year.
+        - name: A symposium every summer
+          description: A full day of talks and posters, hosted by a different campus each year. The talks are picked from submitted abstracts.
           icon: hero/calendar-days
-        - name: A platform for early-career scientists
-          description: The club deliberately highlights graduate students, postdocs, and new investigators. Most symposium talks go to trainees and junior faculty rather than to established names.
+        - name: Trainees at the podium
+          description: Most of the talks go to graduate students, postdocs and new faculty rather than to established names.
           icon: hero/academic-cap
-        - name: A year-round back channel
-          description: A city-wide Slack forum for reagents, protocols, troubleshooting, instrument time, and job postings — plus a mailing list carrying seminar announcements and Zoom links from every participating institution.
+        - name: A Slack that runs all year
+          description: Reagents, protocols, instrument time and job postings, plus a mailing list carrying seminar announcements from every participating institution.
           icon: hero/chat-bubble-left-right
     design:
       css_class: "bg-gradient-to-b from-gray-50 to-white dark:from-gray-900 dark:to-gray-800"
@@ -120,7 +121,7 @@ sections:
     id: keynotes-2026
     content:
       title: Most recent keynotes
-      subtitle: '3rd Annual Symposium · Columbia University · July 21, 2026'
+      subtitle: 'Columbia University · July 21, 2026'
       text: ''
       user_groups:
         - 2026 Keynote Speakers
@@ -153,12 +154,12 @@ sections:
     content:
       title: Agenda
       text: |
-        The program is built from **submitted abstracts** — two keynotes, selected talks, and a poster session over lunch. Every symposium keeps its own running order, so past agendas stay online:
+        Two keynotes, short talks picked from submitted abstracts, and a poster session over lunch. Every symposium keeps its own running order:
 
-        - [**2027 — 4th Annual**](/events/symposium-2027/) · summer, date to be announced · registration and abstracts open in the spring
-        - [**2026 — 3rd Annual**](/events/symposium-2026/) · Columbia University Irving Medical Center · [agenda](/events/symposium-2026/#agenda)
-        - [**2025 — 2nd Annual**](/events/symposium-2025/) · Albert Einstein College of Medicine · [agenda](/events/symposium-2025/#agenda)
-        - [**2024 — 1st Annual**](/events/symposium-2024/) · the first in-person meeting
+        - [**2027**](/events/symposium-2027/) · summer, date to be announced · registration and abstracts open in the spring
+        - [**2026**](/events/symposium-2026/) · Columbia University Irving Medical Center · [agenda](/events/symposium-2026/#agenda)
+        - [**2025**](/events/symposium-2025/) · Albert Einstein College of Medicine · [agenda](/events/symposium-2025/#agenda)
+        - [**2024**](/events/symposium-2024/) · the first in-person meeting
     design:
       spacing:
         padding: ['3rem', '0', '1rem', '0']
@@ -196,7 +197,7 @@ sections:
       title: Sponsors
       text: 'The symposium is free to attend because sponsors cover the room, the catering and the poster boards.'
       empty_text: |
-        Sponsors for 2027 are being lined up now — [your company could be here](/sponsors/).
+        Sponsors for 2027 are being lined up. [Your company could be here](/sponsors/).
     design:
       spacing:
         padding: ['3rem', '0', '2rem', '0']

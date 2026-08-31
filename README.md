@@ -61,19 +61,31 @@ left-aligned display type, and the numbers sitting *inside* the hero. That is
 the shape of the Hugo Blox premium **Conference** template's `hero-with-stats`,
 rebuilt here on the current stack (see the note at the end of this file).
 
-Two hero assets are **generated from the club logo**, not drawn by hand, each by
-a build script kept beside its output so it can be re-run if the logo changes:
+The artwork all comes from the club's own printed material. Two source assets
+are committed and everything else is derived from them by a build script kept
+beside its output, so a change to the logo re-flows through the site:
 
-| Asset | Script | What it does |
+| Source | What it is |
+|---|---|
+| `assets/media/logo/lockup.png` | The logo lockup at 3888px wide — coloured roundels, the nucleosome as the "o", the wordmark in black. Rendered from the vector art in the 2024 Save-the-Date PDF, so it is sharp at any size. Counters inside the letters are transparent; the white N/Y/C glyphs are not. |
+| `assets/media/skyline.png` | The skyline as it appears on the flyers, 5100px wide, skyline above and mirrored reflection below. |
+
+| Generated | Script | What it does |
 |---|---|---|
-| `assets/media/hero-skyline.jpg` | `hero-skyline.build.py` | Lifts the skyline silhouette out of the logo (masking off the wordmark and the mirrored reflection) and composites it over a navy gradient with a warm low-left glow. |
-| `assets/media/logo/wordmark-white.png` | `logo/wordmark-white.build.py` | White knockout of the wordmark alone — no skyline, since the hero background already is one. The letters inside the N/Y/C roundels stay transparent so the navy shows through them. |
+| `assets/media/logo/lockup-dark.png` | `logo/lockup-dark.build.py` | The lockup for dark grounds: wordmark recoloured white, and the navy "C" roundel lifted to a lighter tint of the same hue so it does not vanish into the navy hero. Set `LIFT_C = False` to keep the exact brand navy. |
+| `assets/media/hero-skyline.jpg` | `hero-skyline.build.py` | Drops the reflection and the wordmark baked into the skyline art, then composites the silhouette over a navy gradient with a warm low-left glow. |
 
-Re-run either with `python3 <script>` from the repo root (needs `pillow` and
-`numpy`). If the hero image is replaced with a photograph, keep it dark enough
-for white text, or set `text_color_light: false` on the block.
+Re-run either with `python3 <script>` from the repo root (needs `pillow`,
+`numpy` and `scipy`). If the hero image is replaced with a photograph, keep it
+dark enough for white text, or set `text_color_light: false` on the block.
 
-`static/media/logo/wordmark-white.png` is a **copy** of the asset version: the
+Note that the wordmark is **baked into the skyline artwork** in every PDF the
+club has published, so `hero-skyline.build.py` has to mask it off — the hero
+draws its own lockup on top. It finds it by colour rather than by coordinates:
+within the masthead band the skyline is flat mid grey, so anything saturated or
+near-black there is logo.
+
+`static/media/logo/lockup-dark.png` is a **copy** of the asset version: the
 hero uses a raw `<img src="/media/...">`, which resolves against `static/`, not
 `assets/`. Update both if you change it.
 
