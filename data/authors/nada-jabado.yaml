@@ -1,0 +1,17 @@
+schema: hugoblox/author/v1
+slug: nada-jabado
+weight: 1
+name:
+  display: Nada Jabado
+  family: Jabado
+role: Keynote Speaker
+bio: Oncohistones and the chromatin basis of paediatric brain tumours.
+affiliations:
+  - name: McGill University
+    url: https://www.mcgill.ca/
+interests:
+  - Oncohistones
+  - Paediatric high-grade glioma
+  - Histone H3 mutations
+user_groups:
+  - 2024 Keynote Speakers

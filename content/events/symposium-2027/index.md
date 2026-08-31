@@ -1,5 +1,5 @@
 ---
-title: 4th Annual NYC Chromatin Club Symposium
+title: NYC Chromatin Club Symposium 2027
 summary: Summer 2027. Date, host campus, keynotes and abstract deadline to be announced.
 date: 2027-07-01
 # `lastmod` is set explicitly because the layout's "Last updated on" line
@@ -19,7 +19,7 @@ date_text: 'To be announced — summer 2027'
 show_date: false
 
 location: To be announced
-abstract: The fourth annual gathering of the New York City chromatin community. Free to attend, with the program built from submitted abstracts.
+abstract: The 2027 gathering of the New York City chromatin community. Free to attend, with the program built from submitted abstracts.
 
 tags:
   - Symposium
@@ -46,7 +46,7 @@ registration_closed: false
 registration_note: 'Registration is free. It opens in the spring, and goes to the mailing list first.'
 ---
 
-The fourth annual symposium is planned for **summer 2027**. The date, the host campus, the keynote speakers and the abstract deadline all go out on the [mailing list](/join/) before they appear anywhere else.
+The next symposium is planned for **summer 2027**. The date, the host campus, the keynote speakers and the abstract deadline all go out on the [mailing list](/join/) before they appear anywhere else.
 
 {{< event-actions >}}
 

@@ -16,7 +16,7 @@ sections:
     id: keynotes-2026
     content:
       title: 2026 keynotes
-      subtitle: '3rd Annual Symposium · Columbia University · July 21, 2026'
+      subtitle: 'Columbia University · July 21, 2026'
       user_groups:
         - 2026 Keynote Speakers
       sort_by: 'weight'
@@ -40,7 +40,7 @@ sections:
     id: keynotes-2025
     content:
       title: 2025 keynotes
-      subtitle: '2nd Annual Symposium · Albert Einstein College of Medicine · July 15, 2025'
+      subtitle: 'Albert Einstein College of Medicine · July 15, 2025'
       user_groups:
         - 2025 Keynote Speakers
       sort_by: 'weight'

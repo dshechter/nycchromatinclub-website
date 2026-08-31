@@ -206,7 +206,7 @@ sections:
     id: join-cta
     content:
       title: 'Chromatin in New York? Come join us.'
-      text: 'Membership is free and open to anyone in the New York area working on chromatin, epigenetics, or nuclear biology — faculty, postdocs, students, and staff scientists alike. The 4th Annual Symposium lands in summer 2027 — sign up for the mailing list and the date, the abstract deadline, and seminar Zoom links will reach you first.'
+      text: 'Membership is free and open to anyone in the New York area working on chromatin, epigenetics, or nuclear biology — faculty, postdocs, students, and staff scientists alike. The next symposium lands in summer 2027 — sign up for the mailing list and the date, the abstract deadline, and seminar Zoom links will reach you first.'
       button:
         text: 'Join the mailing list'
         url: '/join/'

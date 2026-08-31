@@ -1,0 +1,36 @@
+<!doctype html>
+<!--
+  Template for the event card images (content/events/<slug>/featured.png).
+  Rendered by assets/media/featured-cards.build.py — see that script.
+  __TITLE__, __SUBTITLE__, __LOGO__ and __FONT__ are substituted in.
+-->
+<meta charset="utf-8">
+<style>
+  @font-face {
+    font-family: 'Inter';
+    src: url('__FONT__') format('woff2');
+    font-weight: 100 900;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1600px; height: 900px; }
+  body {
+    display: flex; flex-direction: column; align-items: center;
+    background: #fff;
+    font-family: 'Inter', 'Liberation Sans', Arial, sans-serif;
+    border-top: 14px solid #ff6600;
+    border-bottom: 14px solid #003884;
+  }
+  .art { width: 74%; margin-top: 46px; }
+  .art img { width: 100%; display: block; }
+  h1 {
+    margin-top: 18px;
+    font-size: 82px; font-weight: 800; letter-spacing: -0.03em;
+    color: #003884;
+  }
+  .rule { width: 160px; height: 6px; background: #ff6600; margin: 30px 0 28px; }
+  .sub { font-size: 40px; color: #6b7280; letter-spacing: -0.01em; }
+</style>
+<div class="art"><img src="__LOGO__"></div>
+<h1>__TITLE__</h1>
+<div class="rule"></div>
+<div class="sub">__SUBTITLE__</div>

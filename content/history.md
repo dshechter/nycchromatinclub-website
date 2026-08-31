@@ -40,7 +40,7 @@ sections:
             <div class="ncc-tl-body">
               <h3>First in-person symposium</h3>
               <p>Four years in, the club met in person for the first time — a full day of talks and posters, with the program built from submitted abstracts rather than an invitation list. That principle has held ever since.</p>
-              <p><a href="/events/symposium-2024/">1st Annual Symposium &rarr;</a></p>
+              <p><a href="/events/symposium-2024/">2024 Symposium &rarr;</a></p>
             </div>
           </li>
 
@@ -49,7 +49,7 @@ sections:
             <div class="ncc-tl-body">
               <h3>Second symposium, at Einstein</h3>
               <p>The Bronx hosted, with keynotes from <strong>Danny Reinberg</strong> and <strong>Bing Ren</strong>. The host campus has rotated every year since, so no single institution owns the meeting.</p>
-              <p><a href="/events/symposium-2025/">2nd Annual Symposium &rarr;</a></p>
+              <p><a href="/events/symposium-2025/">2025 Symposium &rarr;</a></p>
             </div>
           </li>
 
@@ -58,7 +58,7 @@ sections:
             <div class="ncc-tl-body">
               <h3>Third symposium, at Columbia</h3>
               <p>Washington Heights hosted, with keynotes from <strong>Brian Strahl</strong> and <strong>Emily Bernstein</strong>. By now the steering committee spans eight institutions across the city.</p>
-              <p><a href="/events/symposium-2026/">3rd Annual Symposium &rarr;</a></p>
+              <p><a href="/events/symposium-2026/">2026 Symposium &rarr;</a></p>
             </div>
           </li>
 

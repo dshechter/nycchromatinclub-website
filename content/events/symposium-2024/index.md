@@ -1,22 +1,52 @@
 ---
-title: 1st Annual NYC Chromatin Club Symposium
-summary: The inaugural in-person symposium, four years after the club started as a virtual seminar series.
-date: 2024-07-01
+title: NYC Chromatin Club Symposium 2024
+summary: The first in-person symposium, held at the Icahn School of Medicine at Mount Sinai, with a keynote from Nada Jabado.
+date: 2024-07-12
 type: events
 
-event_start: 2024-07-01T09:00:00
-all_day: true
+event_start: 2024-07-12T13:00:00
+event_end: 2024-07-12T19:00:00
+all_day: false
+
+location: Icahn School of Medicine at Mount Sinai
+address:
+  street: 1425 Madison Avenue
+  city: New York
+  region: NY
+  postcode: '10029'
+  country: United States
+
+abstract: The first in-person symposium, four years after the club started as a virtual seminar series. Nada Jabado gave the keynote; the rest of the program was selected from submitted abstracts.
+
+authors:
+  - nada-jabado
 
 tags:
   - Symposium
 ---
 
-The first annual symposium brought the club together in person for the first time, four years after it began in 2020 as a virtual seminar series.
+The first in-person symposium was held in the **Goldwurm Auditorium** at the Icahn School of Medicine at Mount Sinai on July 12, 2024 — four years after the club began in 2020 as a virtual seminar series.
+
+It was held in memory of **C. David Allis**.
+
+## Keynote speaker
+
+**Nada Jabado, MD, PhD** — Professor of Pediatrics and Human Genetics at McGill University, on oncohistones and the histone H3 tail.
+
+The rest of the program was drawn from submitted abstracts, closing with a poster session and reception.
+
+## Agenda
+
+<div class="ncc-schedule">
+
+{{< table path="agenda.csv" header="true" >}}
+
+</div>
 
 <!--
-  TODO (organizers): this page is a stub. The date above (2024-07-01) is a
-  PLACEHOLDER so the page sorts into the right year — it is not the real
-  date. Fill in the actual date, venue, and keynote speakers, and update
-  `date:` and `event_start:` to match, or delete this file if you would
-  rather the archive start at 2025.
+  Edit agenda.csv in this folder rather than this page.
+
+  Transcribed from the official 2024 agenda PDF. Talk titles are
+  deliberately omitted — unpublished work is a personal communication, so
+  the agenda lists speakers and affiliations only.
 -->

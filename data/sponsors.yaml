@@ -56,7 +56,16 @@ years:
     sponsors: []
 
   - year: 2024
-    sponsors: []
+    sponsors:
+      - name: EpiCypher
+        url: https://www.epicypher.com/
+        logo: sponsors/epicypher.png
+      - name: The Tisch Cancer Institute
+        blurb: Icahn School of Medicine at Mount Sinai
+      - name: Friedman Brain Institute
+        blurb: Icahn School of Medicine at Mount Sinai
+      - name: Black Family Stem Cell Institute
+        blurb: Icahn School of Medicine at Mount Sinai
 
 # ---------------------------------------------------------------------
 # The 2026 list above is taken from the official symposium program
@@ -65,7 +74,10 @@ years:
 # assets/media/sponsors/ are extracted from that same PDF, so they are the
 # artwork each company supplied.
 #
-# TODO (organizers): 2024, 2025 and 2027 are still empty. No tiers are
+# The 2024 list is from the Save-the-Date and agenda PDFs: EpiCypher, plus
+# the three Mount Sinai institutes that hosted and underwrote the day.
+#
+# TODO (organizers): 2025 and 2027 are still empty. No tiers are
 # assigned for 2026 either — the program lists sponsors as one group. If
 # the club starts selling tiers, add `tier: lead` etc. and they will group
 # automatically; without a tier they render under one heading.

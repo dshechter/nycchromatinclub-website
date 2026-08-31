@@ -74,6 +74,7 @@ beside its output, so a change to the logo re-flows through the site:
 |---|---|---|
 | `assets/media/logo/lockup-dark.png` | `logo/lockup-dark.build.py` | The lockup for dark grounds: wordmark recoloured white, and the navy "C" roundel lifted to a lighter tint of the same hue so it does not vanish into the navy hero. Set `LIFT_C = False` to keep the exact brand navy. |
 | `assets/media/hero-skyline.jpg` | `hero-skyline.build.py` | Drops the reflection and the wordmark baked into the skyline art, then composites the silhouette over a navy gradient with a warm low-left glow. |
+| `content/events/<slug>/featured.png` | `featured-cards.build.py` | The card image for each symposium. Rendered through headless Chromium from `featured-card.build.html` so the cards are set in the site's own Inter; run `hugo` once first so the font exists. Add a row to `CARDS` in the script for a new symposium. |
 
 Re-run either with `python3 <script>` from the repo root (needs `pillow`,
 `numpy` and `scipy`). If the hero image is replaced with a photograph, keep it
@@ -88,6 +89,15 @@ near-black there is logo.
 `static/media/logo/lockup-dark.png` is a **copy** of the asset version: the
 hero uses a raw `<img src="/media/...">`, which resolves against `static/`, not
 `assets/`. Update both if you change it.
+
+## Naming the symposia
+
+Meetings are named by year — "Symposium 2026", `content/events/symposium-2026/`
+— not by ordinal. The club's printed programs say "2nd Annual", "3rd Annual"
+and so on, but the site drops that: the ordinal has to be recounted everywhere
+each time a year is added, and it crowded the club's own name in the hero. The
+word "annual" still appears where it is simply describing the cadence ("the
+annual summer symposium"), which is accurate and not a label.
 
 ## Brand colors
 
@@ -162,6 +172,11 @@ page pulls it in with:
 ```
 
 Past agendas therefore stay with their symposium and never need migrating.
+
+> **Talk titles are deliberately left out.** Unpublished work presented at the
+> symposium is a personal communication, so the agendas list the speaker and
+> their affiliation and stop there. Keep it that way when adding a year, unless
+> a speaker has asked for their title to appear.
 
 **Registration and abstract links** are front matter on the event page:
 
@@ -263,18 +278,22 @@ Drop a headshot at `assets/media/authors/<slug>.jpg` and it is picked up automat
 
 Search the repo for `TODO (organizers)`. Currently:
 
-- `content/events/symposium-2024/index.md` — stub with a **placeholder date**; needs the real date, venue, and keynotes, or delete the file.
-- `content/events/symposium-2025/agenda.csv` — placeholder times; replace with the real 2025 running order if it exists.
 - `content/events/symposium-2027/index.md` — placeholder date, no agenda or registration URLs yet.
-- `data/sponsors.yaml` — 2024, 2025 and 2027 sponsor lists are empty.
+- `data/sponsors.yaml` — 2025 and 2027 sponsor lists are empty. The 2025 program PDF does not name sponsors; ask the organizers who supported that year.
 - `data/gallery.yaml` — no photos yet.
 - `content/subscribe.md` — replace the `mailto:` with a hosted signup form if the club uses one.
 - `content/join.md` — Slack invite link.
 
-The 2026 symposium is fully populated from the official PDFs: the agenda is
-transcribed from the final schedule, the four sponsors and their logos come from
-the program, and the registration/abstract link and June 5 deadline come from
-the registration sheet.
+2024, 2025 and 2026 are all populated from the official PDFs: each agenda is
+transcribed from that year's final schedule, the 2026 sponsors and their logos
+come from the program, the 2024 sponsors from the Save-the-Date and agenda, and
+the 2026 registration/abstract link and June 5 deadline from the registration
+sheet.
+
+Two 2025 sources disagree on the rooms — the program book says coffee and the
+reception were on the Central Courtyard, the final schedule says the Library
+Lawn Tent. The agenda lists neither, so nothing on the site depends on which is
+right; check with the organizers before adding them.
 - `content/history.md` — the 2020-23 entry describes the virtual era in general
   terms; the speaker list from those years and the date the Slack forum started
   are not recorded anywhere public.

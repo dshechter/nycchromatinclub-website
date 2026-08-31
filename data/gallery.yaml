@@ -26,19 +26,19 @@
 
 albums:
   - year: 2026
-    title: 3rd Annual Symposium
+    title: 2026 Symposium
     location: Columbia University Irving Medical Center
     event_url: /events/symposium-2026/
     photos: []
 
   - year: 2025
-    title: 2nd Annual Symposium
+    title: 2025 Symposium
     location: Albert Einstein College of Medicine
     event_url: /events/symposium-2025/
     photos: []
 
   - year: 2024
-    title: 1st Annual Symposium
+    title: 2024 Symposium
     location: ''
     event_url: /events/symposium-2024/
     photos: []

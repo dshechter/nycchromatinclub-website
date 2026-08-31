@@ -1,5 +1,5 @@
 ---
-title: 3rd Annual NYC Chromatin Club Symposium
+title: NYC Chromatin Club Symposium 2026
 summary: A full day of chromatin talks and posters at Columbia University Irving Medical Center, with keynotes from Brian Strahl and Emily Bernstein.
 date: 2026-07-21
 type: events
@@ -16,7 +16,7 @@ address:
   postcode: '10032'
   country: United States
 
-abstract: The third annual gathering of the New York City chromatin community — two keynote lectures, a program of talks and posters selected from submitted abstracts, and lunch. Free to attend.
+abstract: The 2026 gathering of the New York City chromatin community — two keynote lectures, a program of talks and posters selected from submitted abstracts, and lunch. Free to attend.
 
 authors:
   - brian-strahl
@@ -42,7 +42,7 @@ registration_closed: true
 registration_note: 'This symposium has taken place. Talks and posters were selected from submitted abstracts.'
 ---
 
-The third annual symposium was held at the **Vagelos Education Center**, Columbia University Irving Medical Center, on Tuesday, July 21, 2026 — a full day, free to attend, open to anyone in the New York area working on chromatin, epigenetics, or nuclear biology.
+The 2026 symposium was held at the **Vagelos Education Center**, Columbia University Irving Medical Center, on Tuesday, July 21, 2026 — a full day, free to attend, open to anyone in the New York area working on chromatin, epigenetics, or nuclear biology.
 
 {{< event-actions >}}
 
