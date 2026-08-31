@@ -42,7 +42,7 @@ registration_closed: true
 registration_note: 'This symposium has taken place. Talks and posters were selected from submitted abstracts.'
 ---
 
-The 2026 symposium was held at the **Vagelos Education Center**, Columbia University Irving Medical Center, on Tuesday, July 21, 2026 — a full day, open to anyone in the New York area working on chromatin, epigenetics or nuclear biology.
+The 2026 symposium was held at the **Vagelos Education Center**, Columbia University Irving Medical Center, on Tuesday, July 21, 2026 — a full day, open to anyone in the New York area working on chromatin, epigenetics, or nuclear biology.
 
 {{< event-actions >}}
 

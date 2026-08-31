@@ -22,6 +22,6 @@ The mailing list is how everything reaches the community first — the symposium
   point at it and cannot be reissued.
 -->
 
-A few messages a month, no more. There is no membership application. Anyone working on chromatin, epigenetics or nuclear biology in the New York area is welcome — faculty, postdocs, graduate students, staff scientists, technicians, and undergraduates.
+A few messages a month, no more. There is no membership application. Anyone working on chromatin, epigenetics, or nuclear biology in the New York area is welcome — faculty, postdocs, graduate students, staff scientists, technicians, and undergraduates.
 
 See [Join](/join/) for the Slack forum and the rest of the club's channels.

@@ -8,7 +8,7 @@ sections:
     content:
       title: Join the club
       text: |
-        Open to anyone in the New York area working on chromatin, epigenetics or nuclear biology. There is no application — sign up for the mailing list and you are in.
+        Open to anyone in the New York area working on chromatin, epigenetics, or nuclear biology. There is no application — sign up for the mailing list and you are in.
 
         {{< mailchimp button="Join the mailing list" >}}
     design:
