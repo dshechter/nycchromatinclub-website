@@ -8,9 +8,9 @@ sections:
     content:
       title: About the club
       text: |
-        Chromatin research in New York is spread across a lot of institutions that had little routine contact with each other. Two labs a few miles apart could work on the same question for years without either one knowing.
+        Chromatin research in New York is spread across a lot of institutions that had little routine contact with each other.
 
-        The **NYC Chromatin Club** was founded in 2020 to fix that. It began as a virtual seminar series when the pandemic closed the campuses, and grew into a city-wide community with an annual symposium, a Slack forum, and a mailing list carrying seminar announcements from every participating institution.
+        The **NYC Chromatin Club** was started by researchers from across those institutions to change that. The idea predates the pandemic; the campus closures of 2020 are what got it running, as a virtual seminar series. It grew into a city-wide community with an annual symposium, a Slack forum, and a mailing list carrying seminar announcements from every participating institution.
 
         Most of the speaking slots go to **early-career scientists**. Graduate students, postdocs, and new investigators get the podium, and the symposium program is built from submitted abstracts rather than an invitation list. There is no membership application, and no requirement beyond working on chromatin somewhere in the New York area.
     design:

@@ -100,7 +100,7 @@ sections:
     id: what-we-do
     content:
       title: What the club does
-      text: 'Chromatin labs across New York, in one community. A graduate student at Einstein should know what a postdoc at Rockefeller is working on.'
+      text: 'Chromatin labs from across New York, meeting as one community rather than a dozen separate ones.'
       items:
         - name: A symposium every summer
           description: A full day of talks and posters, hosted by a different campus each year. The talks are picked from submitted abstracts.

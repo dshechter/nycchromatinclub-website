@@ -8,7 +8,7 @@ sections:
     content:
       title: A short history
       text: |
-        The club started because the campuses closed. What began as a way to keep talking through a shutdown turned into the thing New York chromatin research had been missing for decades.
+        Chromatin researchers across the city had wanted a standing, city-wide forum for a while. The campus closures of 2020 are what finally got one running.
     design:
       spacing:
         padding: ['3rem', '0', '0.5rem', '0']
@@ -22,16 +22,16 @@ sections:
           <li>
             <div class="ncc-tl-year">2020</div>
             <div class="ncc-tl-body">
-              <h3>Founded, out of necessity</h3>
-              <p>COVID closed the campuses and with them every seminar, every joint lab meeting, every hallway conversation. <strong>David Shechter</strong> started the NYC Chromatin Club as a virtual seminar series to keep the city's chromatin labs in contact with each other. It was meant to last as long as the shutdown did.</p>
+              <h3>The club starts meeting</h3>
+              <p>A group of chromatin faculty from institutions across the city had been talking about a standing forum well before the pandemic. COVID made it urgent. With the campuses closed, and every seminar and joint lab meeting with them, the club started up as a virtual seminar series, and that format is what made it take hold.</p>
             </div>
           </li>
 
           <li>
             <div class="ncc-tl-year">2020&ndash;22</div>
             <div class="ncc-tl-body">
-              <h3>It outlived the reason for it</h3>
-              <p>The virtual format turned out to solve a problem that predated the pandemic: a postdoc in Manhattan and a graduate student in the Bronx had no standing way to hear each other's work. The club kept going after the campuses reopened, added a Slack forum for the between-meeting conversation, and grew a mailing list carrying seminar announcements across institutions that had never shared one.</p>
+              <h3>It outlasted the shutdown</h3>
+              <p>The club kept going after the campuses reopened. A Slack forum was added for the between-meeting conversation, and the mailing list grew to carry seminar announcements across institutions that had never shared one.</p>
             </div>
           </li>
 
