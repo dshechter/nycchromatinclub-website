@@ -18,10 +18,10 @@ imports:
 # and in netlify.toml together for every Hugo release, and drift between the
 # two is worse than no pin at all.
 #
-# `extended` is NOT required. The blox module ships no .scss and calls no
-# toCSS — styling goes through the Tailwind CLI — and a cold build with
-# non-extended 0.158.0 produces byte-identical output, WebP included. Use
-# extended anyway if you have it; just do not assert it here, or a Hugo that
-# demonstrably works would be rejected.
+# `extended` is not asserted here because the blox module already declares
+# `hugoVersion.extended: true` itself, so Hugo warns without it and repeating
+# the constraint buys nothing. The site does not currently use an
+# extended-only feature — a cold non-extended build is byte-identical — but
+# install extended regardless, because the module asks for it.
 hugoVersion:
   min: '0.158.0'

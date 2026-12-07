@@ -93,10 +93,13 @@
           <ul class="ncc-sponsor-year-list">
             {{ range $sponsors }}
               {{ $logo := "" }}
+              {{ $sponsor_name := .name }}
               {{ with .logo }}
                 {{ with resources.Get (printf "media/%s" .) }}
                   {{ $img := .Fit "300x90 Center q90" }}
-                  {{ $logo = printf `<img src="%s" alt="" width="%d" height="%d" loading="lazy">` $img.RelPermalink $img.Width $img.Height }}
+                  {{/* alt is the sponsor name: in the year-by-year list the logo is the only
+                       thing naming the sponsor, so an empty alt hides it from a screen reader. */}}
+                  {{ $logo = printf `<img src="%s" alt="%s" width="%d" height="%d" loading="lazy">` $img.RelPermalink $sponsor_name $img.Width $img.Height }}
                 {{ end }}
               {{ end }}
               <li{{ if $logo }} class="has-logo"{{ end }}>

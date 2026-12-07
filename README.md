@@ -20,12 +20,14 @@ differs from production. Note that Hugo treats a version mismatch as a **warning
 not an error** — the build still completes. Add `--panicOnWarning` if you want it
 to fail, bearing in mind that makes every other warning fatal too.
 
-**Extended is not required**, despite what this file used to say. The blox module
-ships no `.scss` and calls no `toCSS` — styling goes through the Tailwind CLI —
-and a cold build with non-extended 0.158.0 (with `resources/` and the Hugo cache
-both cleared) produces byte-identical output, all 28 WebP files included. Use
-extended if you have it; it is a superset and a future theme bump could
-reintroduce Sass.
+**Use the extended build.** The blox module declares `hugoVersion.extended: true`
+in its own `hugo.yaml`, so Hugo reports a compatibility warning without it. In
+practice the site does not currently depend on an extended-only feature — blox
+ships no `.scss` and calls no `toCSS`, styling goes through the Tailwind CLI, and
+a cold build with non-extended 0.158.0 (with `resources/` and the Hugo cache both
+cleared) produced byte-identical output, all 28 WebP files included. Treat that
+as a happy accident rather than a guarantee: the module asks for extended, so
+install extended.
 
 ## Where things live
 
