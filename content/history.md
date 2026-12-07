@@ -74,10 +74,10 @@ sections:
         </ol>
 
         <!--
-          TODO (organizers): the 2020-23 entry describes the virtual era in
-          general terms because the specifics are not recorded anywhere
-          public. If you have the speaker list from those years, or the date
-          the Slack forum started, this is the place for it.
+          TODO (organizers): the online era is dated 2020-22 and the venues
+          are on /join/, but the specifics of those years are not recorded
+          anywhere. If you have the speaker list from them, what happened in
+          2023, or the date the Slack forum started, this is the place for it.
         -->
     design:
       spacing:

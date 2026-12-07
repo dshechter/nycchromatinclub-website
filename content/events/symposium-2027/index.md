@@ -44,6 +44,14 @@ abstract_url: ''
 abstract_deadline: ''
 registration_closed: false
 registration_note: 'Registration opens in the spring.'
+
+# The theme prints an author box at the foot of the page, labelled
+# "Authors". On a symposium page the people in `authors:` are keynote
+# speakers, not authors of the page, and the body already introduces them
+# properly under "Keynote speakers". `authors:` stays because it is what
+# generates their /authors/<slug>/ profile pages and drives the speaker
+# showcases; this just suppresses the mislabelled box.
+profile: false
 ---
 
 The next symposium is planned for **summer 2027**. The date, the host campus, the keynote speakers, and the abstract deadline are announced on the [mailing list](/join/).

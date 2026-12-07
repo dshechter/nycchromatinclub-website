@@ -40,6 +40,14 @@ abstract_url: 'https://forms.gle/d2QNhA1np4w7HrAF7'
 abstract_deadline: '2026-06-05'
 registration_closed: true
 registration_note: 'This symposium has taken place. Talks and posters were selected from submitted abstracts.'
+
+# The theme prints an author box at the foot of the page, labelled
+# "Authors". On a symposium page the people in `authors:` are keynote
+# speakers, not authors of the page, and the body already introduces them
+# properly under "Keynote speakers". `authors:` stays because it is what
+# generates their /authors/<slug>/ profile pages and drives the speaker
+# showcases; this just suppresses the mislabelled box.
+profile: false
 ---
 
 The 2026 symposium was held at the **Vagelos Education Center**, Columbia University Irving Medical Center, on Tuesday, July 21, 2026 — a full day, open to anyone in the New York area working on chromatin, epigenetics, or nuclear biology.

@@ -23,6 +23,14 @@ authors:
 
 tags:
   - Symposium
+
+# The theme prints an author box at the foot of the page, labelled
+# "Authors". On a symposium page the people in `authors:` are keynote
+# speakers, not authors of the page, and the body already introduces them
+# properly under "Keynote speakers". `authors:` stays because it is what
+# generates their /authors/<slug>/ profile pages and drives the speaker
+# showcases; this just suppresses the mislabelled box.
+profile: false
 ---
 
 The first in-person symposium was held in the **Goldwurm Auditorium** at the Icahn School of Medicine at Mount Sinai on July 12, 2024 — four years after the club began in 2020 as a virtual seminar series.
