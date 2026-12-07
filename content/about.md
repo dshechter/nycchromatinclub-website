@@ -3,7 +3,7 @@ title: About
 type: landing
 
 sections:
-  - block: markdown
+  - block: page-intro
     id: mission
     content:
       title: About the club

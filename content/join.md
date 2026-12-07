@@ -3,7 +3,7 @@ title: Join
 type: landing
 
 sections:
-  - block: markdown
+  - block: page-intro
     id: intro
     content:
       title: Join the club

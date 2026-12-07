@@ -3,7 +3,7 @@ title: Speakers
 type: landing
 
 sections:
-  - block: markdown
+  - block: page-intro
     content:
       title: Symposium speakers
       text: |

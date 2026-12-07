@@ -15,6 +15,14 @@
   --ncc-orange: #ff6600;
   --ncc-gray: #919191;
   --ncc-navy: #003884;
+
+  /* Button fill. White on the brand orange #FF6600 measures 2.94:1, under the
+     4.5:1 WCAG AA needs for 16px text, and every call to action on the site is
+     white on orange. This is the same hue and saturation at 38% lightness
+     instead of 50%, which measures 4.79:1 with white. The brand orange itself
+     is unchanged and still used wherever it is not carrying white text — the
+     hero kicker (5.90:1 on navy), rules, borders and accents. */
+  --ncc-orange-strong: #c24e00;
 }
 
 /* ---------------------------------------------------------------------
@@ -70,7 +78,7 @@ h1, .prose h1 {
   gap: 0.6rem;
   padding: 0.45rem 1rem;
   border-radius: 999px;
-  background: var(--ncc-orange);
+  background: var(--ncc-orange-strong);
   color: #fff;
   font-weight: 700;
   letter-spacing: 0.02em;
@@ -779,7 +787,7 @@ a.aspect-square:not(:has(img)) > div {
   display: inline-block;
   padding: 0.65rem 1.4rem;
   border-radius: 0.5rem;
-  background: var(--ncc-orange);
+  background: var(--ncc-orange-strong);
   color: #fff;
   font-weight: 700;
   text-decoration: none;
@@ -978,7 +986,7 @@ a.aspect-square:not(:has(img)) > div {
 }
 
 .ncc-hero-btn-primary {
-  background: var(--ncc-orange);
+  background: var(--ncc-orange-strong);
   color: #fff;
 }
 
@@ -1123,7 +1131,7 @@ a.aspect-square:not(:has(img)) > div {
   font-size: 1rem;
   font-weight: 700;
   color: #fff;
-  background: var(--ncc-orange);
+  background: var(--ncc-orange-strong);
   border: 0;
   border-radius: 0.55rem;
   cursor: pointer;

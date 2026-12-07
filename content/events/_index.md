@@ -10,7 +10,7 @@ cascade:
   reading_time: false
 
 sections:
-  - block: markdown
+  - block: page-intro
     id: intro
     content:
       title: Events

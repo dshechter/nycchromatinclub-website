@@ -3,7 +3,7 @@ title: Gallery
 type: landing
 
 sections:
-  - block: markdown
+  - block: page-intro
     id: intro
     content:
       title: Gallery

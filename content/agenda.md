@@ -8,7 +8,7 @@ type: landing
 # day. Add a line under "Past agendas" when a symposium has been and gone.
 
 sections:
-  - block: markdown
+  - block: page-intro
     content:
       title: Agenda
       text: |
