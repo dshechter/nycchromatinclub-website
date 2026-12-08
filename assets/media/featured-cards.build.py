@@ -8,6 +8,10 @@ Rendered through headless Chromium rather than drawn with Pillow, so the cards
 are set in the site's own Inter instead of whatever face happens to be
 installed. Pass the browser with --chrome, or set CHROME.
 
+Re-running this rewrites every card, and a different Chromium build hints text
+slightly differently, so the PNGs churn even when nothing about them changed.
+If you only meant to add or edit one card, `git checkout --` the others back.
+
 The cards live beside the event pages they belong to, which is why the outputs
 are not next to this script; the template is assets/media/featured-card.build.html.
 
@@ -30,6 +34,10 @@ CARDS = [
     ("symposium-2024", "Symposium 2024", "July 12, 2024 &nbsp;·&nbsp; Icahn School of Medicine at Mount Sinai"),
     ("symposium-2025", "Symposium 2025", "July 15, 2025 &nbsp;·&nbsp; Albert Einstein College of Medicine"),
     ("symposium-2026", "Symposium 2026", "July 21, 2026 &nbsp;·&nbsp; Columbia University"),
+    # No date or venue yet. The card still has to exist: it is the event's
+    # share image as well as its listing thumbnail, and 2027 was the only
+    # symposium without one.
+    ("symposium-2027", "Symposium 2027", "Summer 2027 &nbsp;·&nbsp; Date and venue to be announced"),
 ]
 
 

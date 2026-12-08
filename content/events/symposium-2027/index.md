@@ -5,7 +5,9 @@ date: 2027-07-01
 # `lastmod` is set explicitly because the layout's "Last updated on" line
 # falls back to `date`, which here is a placeholder — without this the page
 # footer advertised "Last updated on Jul 1, 2027", a date in the future.
-lastmod: 2026-08-31
+# It does NOT update itself: bump it when you edit this page, or the footer
+# claims the page is older than it is. Delete it once `date` is a real date.
+lastmod: 2026-12-08
 type: events
 
 # NOTE: `date:` above is a PLACEHOLDER. Hugo needs a date to sort this

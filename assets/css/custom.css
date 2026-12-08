@@ -16,13 +16,17 @@
   --ncc-gray: #919191;
   --ncc-navy: #003884;
 
-  /* Button fill. White on the brand orange #FF6600 measures 2.94:1, under the
-     4.5:1 WCAG AA needs for 16px text, and every call to action on the site is
-     white on orange. This is the same hue and saturation at 38% lightness
-     instead of 50%, which measures 4.79:1 with white. The brand orange itself
-     is unchanged and still used wherever it is not carrying white text — the
-     hero kicker (5.90:1 on navy), rules, borders and accents. */
-  --ncc-orange-strong: #c24e00;
+  /* NOTE on buttons. Every call to action is white on --ncc-orange, which
+     measures 2.94:1 — below the 4.5:1 WCAG AA wants for 16px text, and below
+     the 3:1 for large text too, so it cannot be rescued by sizing up. Keeping
+     the vivid brand orange here is a deliberate choice, made against a
+     measured alternative; it is not an oversight, so please do not "fix" it
+     without asking. Two options were rendered and rejected: #C24E00 with white
+     text (4.79:1), and #FF6600 with #1A1A1A text (5.93:1). The second one
+     keeps this exact orange if the trade is ever revisited.
+
+     Orange carrying white text is only these buttons. Everywhere else the
+     orange passes comfortably: the hero kicker is 5.90:1 on navy. */
 }
 
 /* ---------------------------------------------------------------------
@@ -78,7 +82,7 @@ h1, .prose h1 {
   gap: 0.6rem;
   padding: 0.45rem 1rem;
   border-radius: 999px;
-  background: var(--ncc-orange-strong);
+  background: var(--ncc-orange);
   color: #fff;
   font-weight: 700;
   letter-spacing: 0.02em;
@@ -100,6 +104,27 @@ h1, .prose h1 {
   overflow-x: auto;
   -webkit-overflow-scrolling: touch;
   margin: 1.5rem 0;
+
+  /* The agenda is wider than a phone, so it scrolls sideways — but a plain
+     overflow container gives no sign of that, and on a 390px screen the
+     Location column is entirely off the right edge with nothing to suggest
+     it exists. These four layers are the usual pure-CSS scroll shadow: the
+     two `local` gradients are painted with the content and so slide away as
+     you scroll, uncovering the two `scroll` shadows pinned to the edges.
+     The shadow on an edge therefore appears only while there is more table
+     in that direction, and disappears at either end. */
+  background:
+    linear-gradient(to right, var(--ncc-schedule-bg, #fff) 30%, rgba(255, 255, 255, 0)) left center,
+    linear-gradient(to left, var(--ncc-schedule-bg, #fff) 30%, rgba(255, 255, 255, 0)) right center,
+    radial-gradient(farthest-side at 0 50%, rgba(0, 0, 0, 0.16), rgba(0, 0, 0, 0)) left center,
+    radial-gradient(farthest-side at 100% 50%, rgba(0, 0, 0, 0.16), rgba(0, 0, 0, 0)) right center;
+  background-repeat: no-repeat;
+  background-size: 44px 100%, 44px 100%, 14px 100%, 14px 100%;
+  background-attachment: local, local, scroll, scroll;
+}
+
+.dark .ncc-schedule {
+  --ncc-schedule-bg: #0f172a;
 }
 
 .ncc-schedule table {
@@ -787,7 +812,7 @@ a.aspect-square:not(:has(img)) > div {
   display: inline-block;
   padding: 0.65rem 1.4rem;
   border-radius: 0.5rem;
-  background: var(--ncc-orange-strong);
+  background: var(--ncc-orange);
   color: #fff;
   font-weight: 700;
   text-decoration: none;
@@ -986,7 +1011,7 @@ a.aspect-square:not(:has(img)) > div {
 }
 
 .ncc-hero-btn-primary {
-  background: var(--ncc-orange-strong);
+  background: var(--ncc-orange);
   color: #fff;
 }
 
@@ -1131,7 +1156,7 @@ a.aspect-square:not(:has(img)) > div {
   font-size: 1rem;
   font-weight: 700;
   color: #fff;
-  background: var(--ncc-orange-strong);
+  background: var(--ncc-orange);
   border: 0;
   border-radius: 0.55rem;
   cursor: pointer;

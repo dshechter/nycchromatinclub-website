@@ -333,9 +333,9 @@ user_groups:                # drives which team-showcase blocks show them
 ```
 
 Drop a headshot at `assets/media/authors/<slug>.jpg` and it is picked up
-automatically — note that the filename must match the author's **slug**, which
-is not always their name (`steve-josefowicz.jpg`, not `steven-josefowicz.jpg`).
-Without one the theme falls back to a letter avatar.
+automatically — the filename must match the author's **slug**, so keep the slug
+and the display name in step when adding someone. Without a headshot the theme
+falls back to a letter avatar.
 
 The organizing-committee headshots are cropped from the organizing-committee slide
 of the club's own July 2025 intro deck.
